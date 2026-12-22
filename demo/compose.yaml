@@ -1,0 +1,113 @@
+name: peak-sales
+
+services:
+  postgres:
+    image: postgres:18
+    cpus: 2
+    mem_limit: 1500m
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: shop
+      ORDER_ROWS: ${ORDER_ROWS:-1000000}
+    command:
+      - postgres
+      - -c
+      - wal_level=logical
+      - -c
+      - max_slot_wal_keep_size=2GB
+      - -c
+      - shared_buffers=384MB
+    volumes:
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - ./postgres/allow-replication.sh:/docker-entrypoint-initdb.d/allow-replication.sh:ro
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "shop"]
+      interval: 2s
+      retries: 90
+
+  # Read replica, used only for the comparison. Same CPU limit as Pinot.
+  replica:
+    image: postgres:18
+    profiles: [compare]
+    cpus: 4
+    mem_limit: 1500m
+    user: postgres
+    environment:
+      PGPASSWORD: postgres
+    depends_on:
+      postgres: {condition: service_healthy}
+    entrypoint: ["bash", "-c"]
+    command:
+      - |
+        [ -s "$$PGDATA/PG_VERSION" ] || pg_basebackup -h postgres -U postgres -D "$$PGDATA" -R -X stream
+        chmod 700 "$$PGDATA"
+        exec postgres -c shared_buffers=384MB -c hot_standby_feedback=on -c listen_addresses='*'
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 2s
+      retries: 90
+
+  kafka:
+    image: apache/kafka:4.1.1
+    mem_limit: 1g
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_NUM_PARTITIONS: 4
+    healthcheck:
+      test: ["CMD", "/opt/kafka/bin/kafka-topics.sh", "--bootstrap-server", "kafka:9092", "--list"]
+      interval: 5s
+      retries: 30
+
+  connect:
+    image: quay.io/debezium/connect:3.3
+    mem_limit: 1500m
+    depends_on:
+      kafka: {condition: service_healthy}
+      postgres: {condition: service_healthy}
+    environment:
+      BOOTSTRAP_SERVERS: kafka:9092
+      GROUP_ID: connect
+      CONFIG_STORAGE_TOPIC: connect_configs
+      OFFSET_STORAGE_TOPIC: connect_offsets
+      STATUS_STORAGE_TOPIC: connect_status
+      OFFSET_FLUSH_INTERVAL_MS: 5000
+      KAFKA_HEAP_OPTS: -Xms256m -Xmx1g
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8083/connectors"]
+      interval: 3s
+      retries: 60
+    ports: ["8083:8083"]
+
+  pinot:
+    image: apachepinot/pinot:1.6.1
+    command: QuickStart -type EMPTY
+    cpus: 4
+    mem_limit: 3500m
+    environment:
+      JAVA_OPTS: -Xms1g -Xmx2g
+    depends_on:
+      kafka: {condition: service_healthy}
+    ports: ["9000:9000", "8000:8000"]
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:9000/health"]
+      interval: 3s
+      retries: 60
+
+  bench:
+    image: postgres:18
+    entrypoint: ["sleep", "infinity"]
+    environment:
+      PGHOST: postgres
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: shop
+    volumes:
+      - ./bench:/bench:ro

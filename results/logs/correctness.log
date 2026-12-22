@@ -1,0 +1,7 @@
+# orders created by the freshness test (order_id > 1000000), status|count|sum
+## PostgreSQL
+FAILED|12003|1205998298
+PAID|67817|6805224213
+## Pinot
+FAILED|12003|1205998298
+PAID|67817|6805224213

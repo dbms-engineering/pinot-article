@@ -1,0 +1,6 @@
+{
+ "numDocsScanned": 36381,
+ "totalDocs": 5000000,
+ "numEntriesScannedInFilter": 200000,
+ "numSegmentsMatched": 64
+}

@@ -1,0 +1,18 @@
+{
+	"schemaName": "orders",
+	"primaryKeyColumns": ["order_id"],
+	"dimensionFieldSpecs": [
+		{"name": "order_id", "dataType": "LONG"},
+		{"name": "country", "dataType": "STRING"},
+		{"name": "category", "dataType": "STRING"},
+		{"name": "payment_provider", "dataType": "STRING"},
+		{"name": "status", "dataType": "STRING"}
+	],
+	"metricFieldSpecs": [
+		{"name": "amount_cents", "dataType": "LONG"}
+	],
+	"dateTimeFieldSpecs": [
+		{"name": "created_at", "dataType": "TIMESTAMP", "format": "TIMESTAMP", "granularity": "1:MILLISECONDS"},
+		{"name": "updated_at", "dataType": "TIMESTAMP", "format": "TIMESTAMP", "granularity": "1:MILLISECONDS"}
+	]
+}

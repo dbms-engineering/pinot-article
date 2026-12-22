@@ -1,0 +1,6 @@
+00:57:02Z before stop: retained=9725 kB active=true
+00:57:04Z connector stopped: retained=9732 kB active=false
+number of transactions actually processed: 164271
+tps = 8218.986860 (without initial connection time)
+00:57:24Z after 20 s of checkout: retained=86 MB active=false
+00:58:05Z 40 s after restart: retained=1226 kB active=true

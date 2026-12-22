@@ -1,0 +1,55 @@
+{
+ "design": "pinot",
+ "transactions_per_second": 5422.05,
+ "checkout_ms": {
+  "p50": 1.146,
+  "p95": 2.779,
+  "p99": 6.551
+ },
+ "transactions_each_second": [
+  620,
+  3827,
+  5689,
+  4607,
+  5964,
+  5674,
+  6055,
+  5074,
+  5212,
+  6057,
+  4615,
+  5813,
+  6148,
+  6134,
+  4195,
+  5013,
+  5581,
+  5705,
+  5553,
+  5995,
+  4910
+ ],
+ "dashboard_ms": {
+  "p50": 63.211084000002415,
+  "p95": 130.5895840000062,
+  "p99": 164.53525000000013
+ },
+ "dashboard_queries": 160,
+ "matview_refresh_s": [],
+ "cpu_percent_mean": {
+  "replica": 32.723,
+  "connect": 44.468,
+  "pinot": 108.51000000000002,
+  "bench": 32.486999999999995,
+  "kafka": 45.138999999999996,
+  "postgres": 177.65
+ },
+ "memory_last": {
+  "replica": "198.5MiB",
+  "connect": "833.6MiB",
+  "pinot": "1.968GiB",
+  "bench": "1.23MiB",
+  "kafka": "645.6MiB",
+  "postgres": "248.3MiB"
+ }
+}
