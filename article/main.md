@@ -6,7 +6,7 @@ Your managers refresh the sales screen every few seconds on the busiest day of t
 
 It is 09:00 on Black Friday. Trading wants sales per minute. Payments wants to know which provider is failing. Both teams refresh their screens every few seconds.
 
-If those screens query the database that takes your orders, they compete with customers for the same CPU. We measured how much, using [the checkout load test in our repository](https://github.com/dbms-engineering/using-apache-pinot/blob/main/demo/bench/run.py). Dashboard queries on the primary database cut checkout throughput by **42%** and raised the slowest checkout times from 6 ms to 48 ms.
+If those screens query the database that takes your orders, they compete with customers for the same CPU. We measured how much, using [the checkout load test in our repository](https://github.com/dbms-engineering/using-apache-pinot/blob/main/demo/bench/run.py). Dashboard queries on the primary database cut checkout throughput by **42%** and made the slow end of checkout almost eight times worse: p99 latency, the time that 99 in 100 checkouts beat, rose from 6.3 ms to 48.2 ms.
 
 Nobody notices an analytics query. They notice the checkout page that hangs.
 
@@ -28,13 +28,15 @@ The African context makes this more urgent. On 27 November 2026, [Capitec report
 
 We ran the same checkout load against four designs, three times each, with dashboards querying at the same time. The [raw results for every run](https://github.com/dbms-engineering/using-apache-pinot/tree/main/results/1m) are in the repository.
 
-| Design | Checkout throughput (orders/s) | Slowest 1% of checkouts (ms) |
+| Design | Checkout throughput (orders/s) | p99 checkout latency (ms) |
 | --- | ---: | ---: |
 | No dashboards (baseline) | 5,402 | 6.3 |
 | Dashboards on the primary database | 3,155 | 48.2 |
 | Materialized views | 5,048 | 6.9 |
 | Read replica | 4,737 | 8.8 |
 | Apache Pinot | 4,815 | 8.7 |
+
+The p99 column is the time within which 99% of checkouts finished. Lower is better.
 
 All three designs that move dashboards off the primary kept checkout within 13% of the baseline throughput. At 1 million orders, a read replica or a materialized view is a sound first step. Pinot's advantages show up in three other places.
 
