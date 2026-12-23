@@ -1,0 +1,30 @@
+2026-12-23 10:48:41.304 UTC [30] LOG:  checkpoint complete: wrote 15 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 1 removed, 0 recycled; write=0.004 s, sync=0.019 s, total=0.050 s; sync files=10, longest=0.018 s, average=0.002 s; distance=106 kB, estimate=14775 kB; lsn=0/EB01FE48, redo lsn=0/EB01FDF0
+2026-12-23 10:50:30.643 UTC [2063] ERROR:  could not resize shared memory segment "/PostgreSQL.1753536506" to 6311936 bytes: No space left on device
+2026-12-23 10:50:30.643 UTC [2063] STATEMENT:  SELECT date_trunc('minute', created_at) AS minute, count(*), sum(amount_cents)
+	FROM orders
+	WHERE status = 'PAID' AND created_at > now() - interval '60 minutes'
+	GROUP BY 1 ORDER BY 1;
+2026-12-23 10:50:30.643 UTC [2062] ERROR:  could not resize shared memory segment "/PostgreSQL.2902445458" to 6311936 bytes: No space left on device
+2026-12-23 10:50:30.643 UTC [2062] STATEMENT:  SELECT date_trunc('minute', created_at) AS minute, count(*), sum(amount_cents)
+	FROM orders
+	WHERE status = 'PAID' AND created_at > now() - interval '60 minutes'
+	GROUP BY 1 ORDER BY 1;
+--
+	GROUP BY 1 ORDER BY 1;
+2026-12-23 10:50:30.720 UTC [2059] ERROR:  could not resize shared memory segment "/PostgreSQL.3559268720" to 6311936 bytes: No space left on device
+2026-12-23 10:50:30.720 UTC [2059] STATEMENT:  SELECT date_trunc('minute', created_at) AS minute, count(*), sum(amount_cents)
+	FROM orders
+	WHERE status = 'PAID' AND created_at > now() - interval '60 minutes'
+	GROUP BY 1 ORDER BY 1;
+--
+	GROUP BY 1 ORDER BY 1;
+2026-12-23 10:50:30.721 UTC [2060] ERROR:  could not resize shared memory segment "/PostgreSQL.1685740108" to 6311936 bytes: No space left on device
+2026-12-23 10:50:30.721 UTC [2060] STATEMENT:  SELECT date_trunc('minute', created_at) AS minute, count(*), sum(amount_cents)
+	FROM orders
+	WHERE status = 'PAID' AND created_at > now() - interval '60 minutes'
+	GROUP BY 1 ORDER BY 1;
+--
+2026-12-23 10:50:30.730 UTC [1] LOG:  background worker "parallel worker" (PID 2070) exited with exit code 1
+2026-12-23 10:51:50.834 UTC [2314] ERROR:  could not resize shared memory segment "/PostgreSQL.1897945650" to 6311936 bytes: No space left on device
+2026-12-23 10:51:50.834 UTC [2314] STATEMENT:  SELECT date_trunc('minute', created_at) AS minute, count(*), sum(amount_cents)
+	FROM orders

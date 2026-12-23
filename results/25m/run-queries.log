@@ -1,0 +1,129 @@
+sales-per-minute   primary  p50  1518.5 ms
+sales-per-minute   replica  p50  1990.3 ms
+sales-per-minute   pinot    p50    22.0 ms
+payment-success    primary  p50     0.0 ms
+payment-success    replica  p50     0.0 ms
+payment-success    pinot    p50     3.0 ms
+top-categories     primary  p50  2433.4 ms
+top-categories     replica  p50  1492.1 ms
+top-categories     pinot    p50   123.0 ms
+capacity primary      0.1 q/s
+capacity replica      0.2 q/s
+Exception in thread Thread-2 (client):
+Exception in thread Thread-3 (client):
+Exception in thread Thread-1 (client):
+Exception in thread Thread-6 (client):
+Exception in thread Thread-4 (client):
+Exception in thread Thread-7 (client):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+Exception in thread Thread-5 (client):
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+Exception in thread Thread-8 (client):
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+capacity pinot        0.1 q/s
+storage {'table': 2259288064, 'indexes': 1123098624} pinot 1246391333
+
+real	13m49.780s
+user	0m7.020s
+sys	0m3.288s

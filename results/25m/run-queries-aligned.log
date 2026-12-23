@@ -1,0 +1,129 @@
+anchor age at start (s): 3534 window counts: {'15m': {'postgres': 259846, 'pinot': 259846}, '60m': {'postgres': 1040391, 'pinot': 1040391}, '24h': {'postgres': 25000000, 'pinot': 25000000}}
+sales-per-minute   primary  p50  1470.2 ms
+sales-per-minute   replica  p50  1030.8 ms
+sales-per-minute   pinot    p50    28.0 ms
+payment-success    primary  p50  1683.5 ms
+payment-success    replica  p50  1696.9 ms
+payment-success    pinot    p50    10.0 ms
+top-categories     primary  p50  2462.0 ms
+top-categories     replica  p50  1529.2 ms
+top-categories     pinot    p50   164.0 ms
+capacity primary      0.1 q/s
+capacity replica      0.1 q/s
+Exception in thread Thread-1 (client):
+Exception in thread Thread-2 (client):
+Exception in thread Thread-8 (client):
+Exception in thread Thread-4 (client):
+Exception in thread Thread-6 (client):
+Exception in thread Thread-5 (client):
+Exception in thread Thread-7 (client):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception in thread Thread-3 (client):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+capacity pinot        0.0 q/s
+
+real	16m43.953s
+user	0m7.668s
+sys	0m3.654s

@@ -1,0 +1,9 @@
+primary     1230 tx/s  checkout p99   11.2 ms  dashboard p50     19 p99     87 ms
+matview     1238 tx/s  checkout p99   10.5 ms  dashboard p50      0 p99      1 ms
+replica     1149 tx/s  checkout p99   22.4 ms  dashboard p50     16 p99     56 ms
+pinot       1085 tx/s  checkout p99   14.3 ms  dashboard p50     16 p99    148 ms
+none        1178 tx/s  checkout p99   10.1 ms  dashboard p50      0 p99      0 ms
+
+real	2m27.790s
+user	0m3.401s
+sys	0m1.938s

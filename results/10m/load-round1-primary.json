@@ -1,0 +1,51 @@
+{
+ "design": "primary",
+ "transactions_per_second": 101.9,
+ "checkout_ms": {
+  "p50": 11.78,
+  "p95": 183.153,
+  "p99": 922.149
+ },
+ "transactions_each_second": [
+  361,
+  153,
+  327,
+  252,
+  237,
+  202,
+  118,
+  74,
+  36,
+  15,
+  54,
+  42,
+  17,
+  40,
+  110
+ ],
+ "dashboard_ms": {
+  "p50": 11580.062,
+  "p95": 20811.98,
+  "p99": 20811.98
+ },
+ "dashboard_queries": 15,
+ "matview_refresh_s": [],
+ "cpu_percent_mean": {
+  "replica": 2.209166666666667,
+  "connect": 1.6808333333333334,
+  "pinot": 2.138333333333333,
+  "postgres": 106.5425,
+  "bench": 0.5058333333333332,
+  "kafka": 15.041666666666666,
+  "book-server-cwa": 0.041666666666666664
+ },
+ "memory_last": {
+  "replica": "499.1MiB",
+  "connect": "484.2MiB",
+  "pinot": "2.603GiB",
+  "postgres": "638.3MiB",
+  "bench": "1.25MiB",
+  "kafka": "485.2MiB",
+  "book-server-cwa": "131MiB"
+ }
+}

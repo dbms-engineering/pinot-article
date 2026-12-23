@@ -1,0 +1,17 @@
+sales-per-minute   primary  p50    16.4 ms
+sales-per-minute   replica  p50    16.9 ms
+sales-per-minute   pinot    p50     8.0 ms
+payment-success    primary  p50     5.4 ms
+payment-success    replica  p50     5.3 ms
+payment-success    pinot    p50     4.0 ms
+top-categories     primary  p50    47.8 ms
+top-categories     replica  p50    49.0 ms
+top-categories     pinot    p50     6.0 ms
+capacity primary     23.3 q/s
+capacity replica     61.1 q/s
+capacity pinot      260.4 q/s
+storage {'table': 90398720, 'indexes': 44974080} pinot 35389493
+
+real	1m26.385s
+user	0m8.649s
+sys	0m4.295s

@@ -1,0 +1,17 @@
+anchor age at start (s): 1029 window counts: {'15m': {'postgres': 104399, 'pinot': 104399}, '60m': {'postgres': 416950, 'pinot': 416950}, '24h': {'postgres': 10000000, 'pinot': 10000000}}
+sales-per-minute   primary  p50   500.9 ms
+sales-per-minute   replica  p50   292.2 ms
+sales-per-minute   pinot    p50    10.0 ms
+payment-success    primary  p50   282.1 ms
+payment-success    replica  p50   157.3 ms
+payment-success    pinot    p50     6.0 ms
+top-categories     primary  p50  1020.2 ms
+top-categories     replica  p50   623.9 ms
+top-categories     pinot    p50    57.0 ms
+capacity primary      0.7 q/s
+capacity replica      2.5 q/s
+capacity pinot       40.6 q/s
+
+real	2m36.347s
+user	0m8.025s
+sys	0m3.676s

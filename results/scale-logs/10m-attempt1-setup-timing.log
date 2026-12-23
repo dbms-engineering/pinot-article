@@ -1,0 +1,30 @@
+start 1798022270.618992
+ Container peak-sales-bench-1 Running 
+ Container peak-sales-kafka-1 Running 
+ Container peak-sales-postgres-1 Running 
+ Container peak-sales-pinot-1 Running 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-postgres-1 Waiting 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-postgres-1 Healthy 
+ Container peak-sales-connect-1 Starting 
+ Container peak-sales-connect-1 Started 
+ Container peak-sales-bench-1 Waiting 
+ Container peak-sales-postgres-1 Waiting 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-connect-1 Waiting 
+ Container peak-sales-pinot-1 Waiting 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-pinot-1 Healthy 
+ Container peak-sales-bench-1 Healthy 
+ Container peak-sales-postgres-1 Healthy 
+ Container peak-sales-connect-1 Healthy 
+stack_up_s 17.1  (includes PostgreSQL generating 10000000 rows)
+connector_registered 1798022290.684741
+pinot_table_created 1798022292.6900961
+Loading orders into Pinot................................................................................................................. done
+stack_up_s=17.1 connector_to_table_s=5.0 table_created_to_count_complete_s=344.1
+LOAD_INTO_PINOT_s (connector registered -> COUNT(*) == rows) = 346.1
+TOTAL_setup_s = 366.2

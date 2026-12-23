@@ -1,0 +1,9 @@
+{
+ "seconds": 20,
+ "ok": 61,
+ "errors": 0,
+ "ok_qps": 3.05,
+ "ok_latency_ms_p50": 2656.9746249988384,
+ "ok_latency_ms_p99": 6107.99387500083,
+ "error_messages": {}
+}

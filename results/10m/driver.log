@@ -1,0 +1,83 @@
+== 2026-12-23 12:04:17 correctness
+# full-table comparison after the initial load, status|count|sum(amount_cents), 10000000 rows
+## PostgreSQL
+FAILED|1498964|150597795079
+PAID|8501036|854240042582
+## Pinot
+FAILED|1498964|150597795079
+PAID|8501036|854240042582
+== 2026-12-23 12:04:41 start replica
+
+real	1m51.991s
+user	0m0.218s
+sys	0m0.101s
+== 2026-12-23 12:06:33 debezium LSN nudge (no-op update of one row; see scale-notes.md)
+UPDATE 1
+slot lag MB|0.000061035156250000000000
+== 2026-12-23 12:06:48 evaluate.py queries
+sales-per-minute   primary  p50   554.2 ms
+sales-per-minute   replica  p50   385.8 ms
+sales-per-minute   pinot    p50    12.0 ms
+payment-success    primary  p50     0.0 ms
+payment-success    replica  p50     0.0 ms
+payment-success    pinot    p50     2.0 ms
+top-categories     primary  p50   923.6 ms
+top-categories     replica  p50   605.2 ms
+top-categories     pinot    p50    86.0 ms
+capacity primary      1.0 q/s
+capacity replica      1.6 q/s
+capacity pinot       41.5 q/s
+storage {'table': 903774208, 'indexes': 449273856} pinot 494492913
+
+real	3m11.059s
+user	0m7.552s
+sys	0m3.450s
+== 2026-12-23 12:09:59 aligned queries
+anchor age at start (s): 1029 window counts: {'15m': {'postgres': 104399, 'pinot': 104399}, '60m': {'postgres': 416950, 'pinot': 416950}, '24h': {'postgres': 10000000, 'pinot': 10000000}}
+sales-per-minute   primary  p50   500.9 ms
+sales-per-minute   replica  p50   292.2 ms
+sales-per-minute   pinot    p50    10.0 ms
+payment-success    primary  p50   282.1 ms
+payment-success    replica  p50   157.3 ms
+payment-success    pinot    p50     6.0 ms
+top-categories     primary  p50  1020.2 ms
+top-categories     replica  p50   623.9 ms
+top-categories     pinot    p50    57.0 ms
+capacity primary      0.7 q/s
+capacity replica      2.5 q/s
+capacity pinot       40.6 q/s
+
+real	2m36.347s
+user	0m8.025s
+sys	0m3.676s
+== 2026-12-23 12:12:35 load round 0
+none        1178 tx/s  checkout p99   11.4 ms  dashboard p50      0 p99      0 ms
+primary      158 tx/s  checkout p99  187.5 ms  dashboard p50  10897 p99  11653 ms
+matview     1002 tx/s  checkout p99   68.7 ms  dashboard p50      0 p99     31 ms
+replica       75 tx/s  checkout p99 2078.5 ms  dashboard p50  18649 p99  20257 ms
+pinot       1251 tx/s  checkout p99   17.9 ms  dashboard p50     98 p99    703 ms
+
+real	2m36.109s
+user	0m3.445s
+sys	0m2.154s
+== 2026-12-23 12:15:11 load round 1
+primary      102 tx/s  checkout p99  922.1 ms  dashboard p50  11580 p99  20812 ms
+matview     1001 tx/s  checkout p99   68.5 ms  dashboard p50      0 p99     54 ms
+replica     1053 tx/s  checkout p99   38.1 ms  dashboard p50   2935 p99   8319 ms
+pinot       1121 tx/s  checkout p99   21.7 ms  dashboard p50     83 p99    348 ms
+none        1297 tx/s  checkout p99   10.2 ms  dashboard p50      0 p99      0 ms
+
+real	2m50.033s
+user	0m3.509s
+sys	0m2.149s
+== 2026-12-23 12:18:02 load round 2
+matview      562 tx/s  checkout p99   85.2 ms  dashboard p50      0 p99    483 ms
+replica     1072 tx/s  checkout p99   29.5 ms  dashboard p50   3106 p99   8268 ms
+pinot        942 tx/s  checkout p99   28.7 ms  dashboard p50    156 p99   1874 ms
+none        1208 tx/s  checkout p99   17.8 ms  dashboard p50      0 p99      0 ms
+primary      114 tx/s  checkout p99  223.2 ms  dashboard p50  10464 p99  22592 ms
+
+real	2m34.007s
+user	0m3.362s
+sys	0m2.127s
+== 2026-12-23 12:20:36 ALL DONE

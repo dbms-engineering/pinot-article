@@ -1,0 +1,116 @@
+== 2026-12-23 13:01:58 correctness
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;[print('|'.join(str(int(x)) if not isinstance(x,str) else x for x in r)) for r in json.load(sys.stdin)['resultTable']['rows']]
+                                                                                                      ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'resultTable'
+# full-table comparison after the initial load, status|count|sum(amount_cents), 25000000 rows
+## PostgreSQL
+FAILED|3753320|377275123242
+PAID|21246680|2135424601513
+## Pinot
+== 2026-12-23 13:03:22 start replica
+
+real	3m9.154s
+user	0m0.278s
+sys	0m0.150s
+== 2026-12-23 13:06:31 debezium LSN nudge (no-op update of one row; see scale-notes.md)
+UPDATE 1
+slot lag MB|0.00011444091796875000
+== 2026-12-23 13:06:47 evaluate.py queries
+Exception in thread Thread-8 (client):
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 153, in client
+    pinot_query_rows(panel_sql("pinot", PANELS[(n + count[n]) % 3]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+capacity pinot        0.1 q/s
+storage {'table': 2259288064, 'indexes': 1123098624} pinot 1246391333
+
+real	13m49.780s
+user	0m7.020s
+sys	0m3.288s
+== 2026-12-23 13:20:37 aligned queries
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/../results/tools/aligned_queries.py", line 55, in client
+    pinot_query_rows(queries[(n + count[n]) % 3])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+capacity pinot        0.0 q/s
+
+real	16m43.953s
+user	0m7.668s
+sys	0m3.654s
+== 2026-12-23 13:37:21 load round 0
+none        1018 tx/s  checkout p99   19.6 ms  dashboard p50      0 p99      0 ms
+primary       86 tx/s  checkout p99  924.8 ms  dashboard p50   1097 p99  54869 ms
+matview      146 tx/s  checkout p99  119.9 ms  dashboard p50      0 p99     46 ms
+replica       57 tx/s  checkout p99  896.9 ms  dashboard p50  67766 p99  70218 ms
+Exception in thread Thread-10 (pinot_dashboard):
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 39, in pinot_dashboard
+    pinot_query_rows(query)
+    ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+pinot        570 tx/s  checkout p99  242.5 ms  dashboard p50      0 p99      0 ms
+
+real	6m27.409s
+user	0m3.568s
+sys	0m2.354s
+== 2026-12-23 13:43:48 load round 1
+primary       58 tx/s  checkout p99  755.9 ms  dashboard p50   1528 p99  62213 ms
+matview      149 tx/s  checkout p99  446.2 ms  dashboard p50      0 p99      1 ms
+replica        8 tx/s  checkout p99 15846.4 ms  dashboard p50   5325 p99 104203 ms
+Exception in thread Thread-9 (pinot_dashboard):
+Traceback (most recent call last):
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/Users/x/miniforge3/lib/python3.13/threading.py", line 995, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 39, in pinot_dashboard
+    pinot_query_rows(query)
+    ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 32, in pinot_query_rows
+    raise RuntimeError(body["exceptions"])
+RuntimeError: [{'message': '1 servers [172.21.0.5_R] not responded', 'errorCode': 427}]
+pinot        562 tx/s  checkout p99   90.6 ms  dashboard p50      0 p99      0 ms
+none        1307 tx/s  checkout p99   11.8 ms  dashboard p50      0 p99      0 ms
+
+real	7m39.482s
+user	0m3.699s
+sys	0m2.480s
+== 2026-12-23 13:51:27 load round 2
+replication slot did not catch up; check the connector
+
+real	1m23.002s
+user	0m2.140s
+sys	0m1.064s
+== 2026-12-23 13:52:50 ALL DONE

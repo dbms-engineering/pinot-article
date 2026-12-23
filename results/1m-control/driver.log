@@ -1,0 +1,62 @@
+== 2026-12-23 14:17:07 correctness
+# full-table comparison after the initial load, status|count|sum(amount_cents), 1000000 rows
+## PostgreSQL
+FAILED|150879|15170040540
+PAID|849121|85336703781
+## Pinot
+FAILED|150879|15170040540
+PAID|849121|85336703781
+== 2026-12-23 14:17:08 start replica
+
+real	3m8.293s
+user	0m0.361s
+sys	0m0.153s
+== 2026-12-23 14:20:16 evaluate.py queries
+sales-per-minute   primary  p50    16.4 ms
+sales-per-minute   replica  p50    16.9 ms
+sales-per-minute   pinot    p50     8.0 ms
+payment-success    primary  p50     5.4 ms
+payment-success    replica  p50     5.3 ms
+payment-success    pinot    p50     4.0 ms
+top-categories     primary  p50    47.8 ms
+top-categories     replica  p50    49.0 ms
+top-categories     pinot    p50     6.0 ms
+capacity primary     23.3 q/s
+capacity replica     61.1 q/s
+capacity pinot      260.4 q/s
+storage {'table': 90398720, 'indexes': 44974080} pinot 35389493
+
+real	1m26.385s
+user	0m8.649s
+sys	0m4.295s
+== 2026-12-23 14:21:43 load round 0
+none        1354 tx/s  checkout p99    9.7 ms  dashboard p50      0 p99      0 ms
+primary     1118 tx/s  checkout p99   12.4 ms  dashboard p50     18 p99    111 ms
+matview     1190 tx/s  checkout p99   17.0 ms  dashboard p50      0 p99      1 ms
+replica     1244 tx/s  checkout p99    9.8 ms  dashboard p50     16 p99     48 ms
+pinot       1194 tx/s  checkout p99   11.0 ms  dashboard p50     15 p99     66 ms
+
+real	2m22.358s
+user	0m3.374s
+sys	0m1.945s
+== 2026-12-23 14:24:05 load round 1
+primary     1230 tx/s  checkout p99   11.2 ms  dashboard p50     19 p99     87 ms
+matview     1238 tx/s  checkout p99   10.5 ms  dashboard p50      0 p99      1 ms
+replica     1149 tx/s  checkout p99   22.4 ms  dashboard p50     16 p99     56 ms
+pinot       1085 tx/s  checkout p99   14.3 ms  dashboard p50     16 p99    148 ms
+none        1178 tx/s  checkout p99   10.1 ms  dashboard p50      0 p99      0 ms
+
+real	2m27.790s
+user	0m3.401s
+sys	0m1.938s
+== 2026-12-23 14:26:33 load round 2
+matview     1077 tx/s  checkout p99   11.0 ms  dashboard p50      0 p99      0 ms
+replica     1371 tx/s  checkout p99   10.0 ms  dashboard p50     17 p99     51 ms
+pinot       1089 tx/s  checkout p99   17.0 ms  dashboard p50     18 p99     46 ms
+none        1180 tx/s  checkout p99   10.5 ms  dashboard p50      0 p99      0 ms
+primary     1218 tx/s  checkout p99   12.3 ms  dashboard p50     17 p99    196 ms
+
+real	2m24.946s
+user	0m3.373s
+sys	0m1.896s
+== 2026-12-23 14:28:58 ALL DONE
