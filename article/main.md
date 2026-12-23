@@ -57,6 +57,22 @@ The heaviest query, top categories, took 547 ms on the replica and 66 ms on Pino
 
 The numbers also matched. We compared order counts and totals for each payment status in both systems, and they were identical ([`correctness.log`](https://github.com/dbms-engineering/using-apache-pinot/blob/main/results/logs/correctness.log)).
 
+## What happens at 10 and 25 million orders
+
+Engineers often say that you do not need Pinot at 1 million orders. They are right, and the 1 million results above show it. So we ran the same tests at 10 and 25 million orders on a second machine, a Mac mini, with its own 1 million control run. [All records are in the repository](https://github.com/dbms-engineering/using-apache-pinot/blob/main/results/scale-summary.md).
+
+| At 10 million orders | Primary | Read replica | Apache Pinot |
+| --- | ---: | ---: | ---: |
+| Top categories, median (ms) | 924 | 605 | 86 |
+| Dashboard capacity (queries/s) | 1.0 | 1.6 | 41.6 |
+| Checkout throughput with dashboards on (orders/s) | 114 | 1,053 | 1,121 |
+| p99 checkout latency (ms) | 223 | 38 | 22 |
+| Data size | 1.35 GB | 1.35 GB | 0.49 GB |
+
+Checkout without any dashboards ran at 1,208 orders per second on this machine, so the primary lost 91% of its throughput and Pinot lost 7%. At 1 million orders on the same machine, dashboards on the primary cost nothing. The problem appears with scale, and it appears quickly.
+
+Pinot also has a cost that grows with scale: **memory**. With upsert on, Pinot keeps a map of every order key on the heap, about 126 bytes per order in our test. A 2 GB heap ran out at 12.7 million orders. At 25 million orders we needed a 4 GB heap and a 5 GB container, and the server was still close to its limit. After the load, dashboard queries timed out. Size the Pinot heap from your order count before the peak, and test it at that count. The [25 million order notes](https://github.com/dbms-engineering/using-apache-pinot/blob/main/results/scale-notes.md) record every step.
+
 ## A guide to using Apache Pinot
 
 This is the shortest path from an orders table to a live dashboard. The [demo repository](https://github.com/dbms-engineering/using-apache-pinot) runs all of it: `demo/compose.yaml` starts the stack and `demo/setup.sh` creates the connector and the Pinot table.
@@ -81,6 +97,8 @@ The first gives Pinot flat rows instead of nested change events. The second stop
 },
 "routing": {"instanceSelectorType": "strictReplicaGroup"}
 ```
+
+Upsert keeps every key in memory, so plan the heap: about 126 bytes per order in our test.
 
 Add indexes for the columns that dashboards filter on, such as `country`, `status`, and `payment_provider`.
 

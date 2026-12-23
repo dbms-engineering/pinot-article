@@ -278,6 +278,22 @@ After that test, we compared the new orders in both systems:
 
 With materialized views, a result can be about 6 seconds old at 1 million orders: the 5-second interval plus the refresh. We did not measure replica delay.
 
+## 6.7 Scale to 10 and 25 million orders
+
+We repeated the tests on a Mac mini with 10 cores and 17 GB of memory. Absolute numbers differ from the laptop runs, so this section has its own 1 million control run. The full tables, logs, and a list of every failure are in [`results/scale-summary.md`](https://github.com/dbms-engineering/using-apache-pinot/blob/main/results/scale-summary.md) and [`results/scale-notes.md`](https://github.com/dbms-engineering/using-apache-pinot/blob/main/results/scale-notes.md).
+
+| Orders | Primary: checkout (orders/s) | Replica: checkout (orders/s) | Pinot: checkout (orders/s) | Baseline (orders/s) |
+| --- | ---: | ---: | ---: | ---: |
+| 1 million | 1,218 | 1,244 | 1,089 | 1,180 |
+| 10 million | 114 | 1,053 | 1,121 | 1,208 |
+| 25 million | 58 | 48 | 562 | 1,050 |
+
+At 25 million orders, the Pinot dashboard thread failed on its first query (error 427), so the Pinot row ran checkout without a dashboard. Do not use it as a measure of Pinot under dashboard load. The replica rows at 25 million orders also varied widely between rounds.
+
+Query results at 10 million orders: top categories took 924 ms on the primary, 605 ms on the replica, and 86 ms on Pinot. Dashboard capacity was 0.97, 1.62, and 41.6 queries per second. Counts and totals matched between PostgreSQL and Pinot. At 25 million orders, single queries on Pinot took 22 to 123 ms, but its capacity measurement failed after the load.
+
+Pinot memory limited the scale. With the demo's 2 GB heap, Pinot stopped with `OutOfMemoryError` at 12.7 million orders. The upsert key map needs roughly 126 bytes of heap per order. At 25 million orders, Pinot needed a 4 GB heap and a 5 GB container, and it spent 38 seconds in garbage collection. We did not run 50 million orders.
+
 ## 7. Operational records
 
 These events happened while we built and tested the design. Each one can happen in production.
@@ -351,7 +367,7 @@ Black Friday 2027 is on 26 November.
 
 - All services shared one laptop, so they could affect each other. A production test needs separate machines.
 - Each load measurement lasted 20 seconds, with three rounds. Longer tests can show effects that we missed.
-- The largest data set was 5 million orders. A large retailer can have much more.
+- The largest data set was 25 million orders, and Pinot's dashboard results at that size are not valid. A large retailer can have much more.
 - The Pinot and replica designs use more hardware than the primary alone.
 - Pinot had a higher memory limit than the replica.
 - We did not tune either database beyond the settings in the demo code.
