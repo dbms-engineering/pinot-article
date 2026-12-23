@@ -1,0 +1,16 @@
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.OutOfMemoryError: Java heap space
+2026/12/23 11:46:45.905 ERROR [StateModel] [HelixTaskExecutor-message_handle_thread_76] Default rollback method invoked on error. Error Code: ERROR
+2026/12/23 11:46:45.912 ERROR [HelixTask] [HelixTaskExecutor-message_handle_thread_76] Message execution failed. msgId: fc4c0205-52a6-41c3-9e8b-644503b3ba88, errorMsg: java.lang.reflect.InvocationTargetException
+2026/12/23 11:46:45.913 ERROR [HelixStateTransitionHandler] [HelixTaskExecutor-message_handle_thread_76] Skip internal error. errCode: ERROR, errMsg: null
+2026/12/23 11:46:56.316 ERROR [InstanceRequestHandler] [pqr-3] Error while processing instance request
+java.lang.OutOfMemoryError: Java heap space
+2026/12/23 11:46:56.316 ERROR [InstanceRequestHandler] [pqr-3] Error while processing instance request
+java.lang.OutOfMemoryError: Java heap space
+2026/12/23 11:46:56.318 ERROR [InstanceRequestHandler] [pqr-3] Query processing error: 
+java.lang.Exception: java.lang.OutOfMemoryError: Java heap space
+	at org.apache.pinot.core.transport.InstanceRequestHandler$1.onFailure(InstanceRequestHandler.java:215)
+	at org.apache.pinot.shaded.com.google.common.util.concurrent.Futures$CallbackListener.run(Futures.java:1127)
+	at org.apache.pinot.shaded.com.google.common.util.concurrent.DirectExecutor.execute(DirectExecutor.java:30)
+	at org.apache.pinot.shaded.com.google.common.util.concurrent.ExecutionList.executeListener(ExecutionList.java:143)
+	at org.apache.pinot.shaded.com.google.common.util.concurrent.ExecutionList.execute(ExecutionList.java:131)

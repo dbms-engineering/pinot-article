@@ -1,0 +1,28 @@
+sales-per-minute   primary  p50   477.1 ms
+sales-per-minute   replica  p50   359.1 ms
+sales-per-minute   pinot    p50    17.0 ms
+payment-success    primary  p50     0.0 ms
+payment-success    replica  p50     0.0 ms
+payment-success    pinot    p50     2.0 ms
+top-categories     primary  p50   928.2 ms
+top-categories     replica  p50   601.0 ms
+top-categories     pinot    p50    68.0 ms
+Traceback (most recent call last):
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 197, in <module>
+    queries()
+    ~~~~~~~^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 181, in queries
+    result["capacity_qps"][design] = capacity(design)
+                                     ~~~~~~~~^^^^^^^^
+  File "/Users/x/pinot-scale/demo/bench/evaluate.py", line 163, in capacity
+    out = sh(f"pgbench -h {host} -n {files} -c {DASHBOARD_CLIENTS} -j 2 -T {SECONDS}")
+  File "/Users/x/pinot-scale/demo/bench/run.py", line 18, in sh
+    return subprocess.run(["docker", "compose", "exec", "-T", "bench", "sh", "-c", script],
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    	cwd=ROOT, check=True, capture_output=True, text=True).stdout
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/x/miniforge3/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['docker', 'compose', 'exec', '-T', 'bench', 'sh', '-c', 'pgbench -h postgres -n -f /bench/pg-sales-per-minute.sql -f /bench/pg-payment-success.sql -f /bench/pg-top-categories.sql -c 8 -j 2 -T 20']' returned non-zero exit status 2.
+python3 bench/evaluate.py queries  7.11s user 3.16s system 7% cpu 2:19.74 total

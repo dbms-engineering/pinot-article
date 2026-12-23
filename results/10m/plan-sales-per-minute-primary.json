@@ -1,0 +1,219 @@
+{
+ "Plan": {
+  "Node Type": "Aggregate",
+  "Strategy": "Sorted",
+  "Partial Mode": "Simple",
+  "Parallel Aware": false,
+  "Async Capable": false,
+  "Startup Cost": 187422.71,
+  "Total Cost": 223345.97,
+  "Plan Rows": 258503,
+  "Plan Width": 48,
+  "Actual Startup Time": 508.824,
+  "Actual Total Time": 543.09,
+  "Actual Rows": 46.0,
+  "Actual Loops": 1,
+  "Disabled": false,
+  "Group Key": [
+   "(date_trunc('minute'::text, created_at))"
+  ],
+  "Shared Hit Blocks": 56,
+  "Shared Read Blocks": 105021,
+  "Shared Dirtied Blocks": 0,
+  "Shared Written Blocks": 0,
+  "Local Hit Blocks": 0,
+  "Local Read Blocks": 0,
+  "Local Dirtied Blocks": 0,
+  "Local Written Blocks": 0,
+  "Temp Read Blocks": 855,
+  "Temp Written Blocks": 858,
+  "Plans": [
+   {
+    "Node Type": "Gather Merge",
+    "Parent Relationship": "Outer",
+    "Parallel Aware": false,
+    "Async Capable": false,
+    "Startup Cost": 187422.71,
+    "Total Cost": 217529.65,
+    "Plan Rows": 258503,
+    "Plan Width": 16,
+    "Actual Startup Time": 508.521,
+    "Actual Total Time": 529.702,
+    "Actual Rows": 267548.0,
+    "Actual Loops": 1,
+    "Disabled": false,
+    "Workers Planned": 2,
+    "Workers Launched": 2,
+    "Shared Hit Blocks": 56,
+    "Shared Read Blocks": 105021,
+    "Shared Dirtied Blocks": 0,
+    "Shared Written Blocks": 0,
+    "Local Hit Blocks": 0,
+    "Local Read Blocks": 0,
+    "Local Dirtied Blocks": 0,
+    "Local Written Blocks": 0,
+    "Temp Read Blocks": 855,
+    "Temp Written Blocks": 858,
+    "Plans": [
+     {
+      "Node Type": "Sort",
+      "Parent Relationship": "Outer",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 186422.69,
+      "Total Cost": 186691.97,
+      "Plan Rows": 107710,
+      "Plan Width": 16,
+      "Actual Startup Time": 502.298,
+      "Actual Total Time": 505.722,
+      "Actual Rows": 89182.67,
+      "Actual Loops": 3,
+      "Disabled": false,
+      "Sort Key": [
+       "(date_trunc('minute'::text, created_at))"
+      ],
+      "Sort Method": "external merge",
+      "Sort Space Used": 2344,
+      "Sort Space Type": "Disk",
+      "Shared Hit Blocks": 56,
+      "Shared Read Blocks": 105021,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 855,
+      "Temp Written Blocks": 858,
+      "Workers": [
+       {
+        "Worker Number": 0,
+        "Sort Method": "external merge",
+        "Sort Space Used": 2256,
+        "Sort Space Type": "Disk"
+       },
+       {
+        "Worker Number": 1,
+        "Sort Method": "external merge",
+        "Sort Space Used": 2240,
+        "Sort Space Type": "Disk"
+       }
+      ],
+      "Plans": [
+       {
+        "Node Type": "Bitmap Heap Scan",
+        "Parent Relationship": "Outer",
+        "Parallel Aware": true,
+        "Async Capable": false,
+        "Relation Name": "orders",
+        "Alias": "orders",
+        "Startup Cost": 5693.38,
+        "Total Cost": 175578.86,
+        "Plan Rows": 107710,
+        "Plan Width": 16,
+        "Actual Startup Time": 20.994,
+        "Actual Total Time": 491.012,
+        "Actual Rows": 89182.67,
+        "Actual Loops": 3,
+        "Disabled": false,
+        "Recheck Cond": "(created_at > (now() - '01:00:00'::interval))",
+        "Rows Removed by Index Recheck": 1926373,
+        "Filter": "(status = 'PAID'::text)",
+        "Rows Removed by Filter": 15765,
+        "Exact Heap Blocks": 12869,
+        "Lossy Heap Blocks": 22734,
+        "Shared Hit Blocks": 40,
+        "Shared Read Blocks": 105021,
+        "Shared Dirtied Blocks": 0,
+        "Shared Written Blocks": 0,
+        "Local Hit Blocks": 0,
+        "Local Read Blocks": 0,
+        "Local Dirtied Blocks": 0,
+        "Local Written Blocks": 0,
+        "Temp Read Blocks": 0,
+        "Temp Written Blocks": 0,
+        "Workers": [
+         {
+          "Worker Number": 0,
+          "Exact Heap Blocks": 12636,
+          "Lossy Heap Blocks": 21662
+         },
+         {
+          "Worker Number": 1,
+          "Exact Heap Blocks": 12524,
+          "Lossy Heap Blocks": 21733
+         }
+        ],
+        "Plans": [
+         {
+          "Node Type": "Bitmap Index Scan",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Index Name": "orders_created_at_idx",
+          "Startup Cost": 0.0,
+          "Total Cost": 5628.75,
+          "Plan Rows": 304575,
+          "Plan Width": 0,
+          "Actual Startup Time": 21.561,
+          "Actual Total Time": 21.562,
+          "Actual Rows": 314843.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Index Cond": "(created_at > (now() - '01:00:00'::interval))",
+          "Index Searches": 1,
+          "Shared Hit Blocks": 0,
+          "Shared Read Blocks": 863,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Workers": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Planning": {
+  "Shared Hit Blocks": 119,
+  "Shared Read Blocks": 23,
+  "Shared Dirtied Blocks": 0,
+  "Shared Written Blocks": 0,
+  "Local Hit Blocks": 0,
+  "Local Read Blocks": 0,
+  "Local Dirtied Blocks": 0,
+  "Local Written Blocks": 0,
+  "Temp Read Blocks": 0,
+  "Temp Written Blocks": 0
+ },
+ "Planning Time": 0.583,
+ "Triggers": [],
+ "JIT": {
+  "Functions": 24,
+  "Options": {
+   "Inlining": false,
+   "Optimization": false,
+   "Expressions": true,
+   "Deforming": true
+  },
+  "Timing": {
+   "Generation": {
+    "Deform": 0.264,
+    "Total": 0.726
+   },
+   "Inlining": 0.0,
+   "Optimization": 0.508,
+   "Emission": 8.363,
+   "Total": 9.597
+  }
+ },
+ "Execution Time": 550.769
+}

@@ -1,0 +1,14 @@
+# Local only. 1) host port 8083 is taken by another container on this machine.
+# 2) Docker's default /dev/shm (64 MB) made PostgreSQL parallel queries fail at 10M rows; raise it.
+services:
+  connect:
+    ports: !override ["18083:8083"]
+  postgres:
+    shm_size: 256m
+  replica:
+    shm_size: 256m
+  # 25M only (added after Pinot OOM at 12.7M rows with -Xmx2g): smallest change that fits the 7.75 GiB Docker VM
+  pinot:
+    mem_limit: 5000m
+    environment:
+      JAVA_OPTS: -Xms1g -Xmx4g

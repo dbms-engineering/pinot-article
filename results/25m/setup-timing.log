@@ -1,0 +1,56 @@
+start 1798024901.942992
+ Network peak-sales_default Creating 
+ Network peak-sales_default Created 
+ Container peak-sales-kafka-1 Creating 
+ Container peak-sales-bench-1 Creating 
+ Container peak-sales-postgres-1 Creating 
+ Container peak-sales-postgres-1 Created 
+ Container peak-sales-bench-1 Created 
+ Container peak-sales-kafka-1 Created 
+ Container peak-sales-pinot-1 Creating 
+ Container peak-sales-connect-1 Creating 
+ Container peak-sales-pinot-1 Created 
+ Container peak-sales-connect-1 Created 
+ Container peak-sales-bench-1 Starting 
+ Container peak-sales-postgres-1 Starting 
+ Container peak-sales-kafka-1 Starting 
+ Container peak-sales-kafka-1 Started 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-postgres-1 Started 
+ Container peak-sales-postgres-1 Waiting 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-bench-1 Started 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-pinot-1 Starting 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-pinot-1 Started 
+ Container peak-sales-postgres-1 Error dependency postgres failed to start
+dependency failed to start: container peak-sales-postgres-1 is unhealthy
+UP_WAIT_FAILED at 1798025088.003432; waiting for postgres to become healthy, then retrying once
+postgres_healthy_at 1798025521.9984052
+ Container peak-sales-bench-1 Running 
+ Container peak-sales-kafka-1 Running 
+ Container peak-sales-postgres-1 Running 
+ Container peak-sales-pinot-1 Running 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-postgres-1 Waiting 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-postgres-1 Healthy 
+ Container peak-sales-connect-1 Starting 
+ Container peak-sales-connect-1 Started 
+ Container peak-sales-pinot-1 Waiting 
+ Container peak-sales-bench-1 Waiting 
+ Container peak-sales-postgres-1 Waiting 
+ Container peak-sales-kafka-1 Waiting 
+ Container peak-sales-connect-1 Waiting 
+ Container peak-sales-bench-1 Healthy 
+ Container peak-sales-kafka-1 Healthy 
+ Container peak-sales-postgres-1 Healthy 
+ Container peak-sales-pinot-1 Healthy 
+ Container peak-sales-connect-1 Healthy 
+stack_up_s 642.6  (includes PostgreSQL generating 25000000 rows)
+connector_registered 1798025545.672169
+pinot_table_created 1798025547.6109922
+Loading orders into Pinot............................................................................................................................................................................................................................................................................................................................................................................

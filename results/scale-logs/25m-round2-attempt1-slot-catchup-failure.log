@@ -1,0 +1,5 @@
+replication slot did not catch up; check the connector
+
+real	1m23.002s
+user	0m2.140s
+sys	0m1.064s

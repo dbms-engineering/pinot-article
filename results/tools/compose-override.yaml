@@ -1,0 +1,9 @@
+# Local only. 1) host port 8083 is taken by another container on this machine.
+# 2) Docker's default /dev/shm (64 MB) made PostgreSQL parallel queries fail at 10M rows; same setting kept for the 1M control.
+services:
+  connect:
+    ports: !override ["18083:8083"]
+  postgres:
+    shm_size: 256m
+  replica:
+    shm_size: 256m

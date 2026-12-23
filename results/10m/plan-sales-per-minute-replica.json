@@ -1,0 +1,219 @@
+{
+ "Plan": {
+  "Node Type": "Aggregate",
+  "Strategy": "Sorted",
+  "Partial Mode": "Simple",
+  "Parallel Aware": false,
+  "Async Capable": false,
+  "Startup Cost": 187236.16,
+  "Total Cost": 222795.87,
+  "Plan Rows": 255887,
+  "Plan Width": 48,
+  "Actual Startup Time": 343.032,
+  "Actual Total Time": 376.187,
+  "Actual Rows": 45.0,
+  "Actual Loops": 1,
+  "Disabled": false,
+  "Group Key": [
+   "(date_trunc('minute'::text, created_at))"
+  ],
+  "Shared Hit Blocks": 56,
+  "Shared Read Blocks": 104840,
+  "Shared Dirtied Blocks": 0,
+  "Shared Written Blocks": 0,
+  "Local Hit Blocks": 0,
+  "Local Read Blocks": 0,
+  "Local Dirtied Blocks": 0,
+  "Local Written Blocks": 0,
+  "Temp Read Blocks": 846,
+  "Temp Written Blocks": 849,
+  "Plans": [
+   {
+    "Node Type": "Gather Merge",
+    "Parent Relationship": "Outer",
+    "Parallel Aware": false,
+    "Async Capable": false,
+    "Startup Cost": 187236.16,
+    "Total Cost": 217038.42,
+    "Plan Rows": 255887,
+    "Plan Width": 16,
+    "Actual Startup Time": 342.324,
+    "Actual Total Time": 363.15,
+    "Actual Rows": 264927.0,
+    "Actual Loops": 1,
+    "Disabled": false,
+    "Workers Planned": 2,
+    "Workers Launched": 2,
+    "Shared Hit Blocks": 56,
+    "Shared Read Blocks": 104840,
+    "Shared Dirtied Blocks": 0,
+    "Shared Written Blocks": 0,
+    "Local Hit Blocks": 0,
+    "Local Read Blocks": 0,
+    "Local Dirtied Blocks": 0,
+    "Local Written Blocks": 0,
+    "Temp Read Blocks": 846,
+    "Temp Written Blocks": 849,
+    "Plans": [
+     {
+      "Node Type": "Sort",
+      "Parent Relationship": "Outer",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 186236.13,
+      "Total Cost": 186502.68,
+      "Plan Rows": 106620,
+      "Plan Width": 16,
+      "Actual Startup Time": 335.936,
+      "Actual Total Time": 339.362,
+      "Actual Rows": 88309.0,
+      "Actual Loops": 3,
+      "Disabled": false,
+      "Sort Key": [
+       "(date_trunc('minute'::text, created_at))"
+      ],
+      "Sort Method": "external merge",
+      "Sort Space Used": 2280,
+      "Sort Space Type": "Disk",
+      "Shared Hit Blocks": 56,
+      "Shared Read Blocks": 104840,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 846,
+      "Temp Written Blocks": 849,
+      "Workers": [
+       {
+        "Worker Number": 0,
+        "Sort Method": "external merge",
+        "Sort Space Used": 2232,
+        "Sort Space Type": "Disk"
+       },
+       {
+        "Worker Number": 1,
+        "Sort Method": "external merge",
+        "Sort Space Used": 2256,
+        "Sort Space Type": "Disk"
+       }
+      ],
+      "Plans": [
+       {
+        "Node Type": "Bitmap Heap Scan",
+        "Parent Relationship": "Outer",
+        "Parallel Aware": true,
+        "Async Capable": false,
+        "Relation Name": "orders",
+        "Alias": "orders",
+        "Startup Cost": 5633.61,
+        "Total Cost": 175508.73,
+        "Plan Rows": 106620,
+        "Plan Width": 16,
+        "Actual Startup Time": 20.488,
+        "Actual Total Time": 325.615,
+        "Actual Rows": 88309.0,
+        "Actual Loops": 3,
+        "Disabled": false,
+        "Recheck Cond": "(created_at > (now() - '01:00:00'::interval))",
+        "Rows Removed by Index Recheck": 1926892,
+        "Filter": "(status = 'PAID'::text)",
+        "Rows Removed by Filter": 15604,
+        "Exact Heap Blocks": 12736,
+        "Lossy Heap Blocks": 22187,
+        "Shared Hit Blocks": 40,
+        "Shared Read Blocks": 104840,
+        "Shared Dirtied Blocks": 0,
+        "Shared Written Blocks": 0,
+        "Local Hit Blocks": 0,
+        "Local Read Blocks": 0,
+        "Local Dirtied Blocks": 0,
+        "Local Written Blocks": 0,
+        "Temp Read Blocks": 0,
+        "Temp Written Blocks": 0,
+        "Workers": [
+         {
+          "Worker Number": 0,
+          "Exact Heap Blocks": 12440,
+          "Lossy Heap Blocks": 22001
+         },
+         {
+          "Worker Number": 1,
+          "Exact Heap Blocks": 12683,
+          "Lossy Heap Blocks": 21938
+         }
+        ],
+        "Plans": [
+         {
+          "Node Type": "Bitmap Index Scan",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Index Name": "orders_created_at_idx",
+          "Startup Cost": 0.0,
+          "Total Cost": 5569.64,
+          "Plan Rows": 301493,
+          "Plan Width": 0,
+          "Actual Startup Time": 21.308,
+          "Actual Total Time": 21.309,
+          "Actual Rows": 311738.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Index Cond": "(created_at > (now() - '01:00:00'::interval))",
+          "Index Searches": 1,
+          "Shared Hit Blocks": 0,
+          "Shared Read Blocks": 855,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Workers": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Planning": {
+  "Shared Hit Blocks": 121,
+  "Shared Read Blocks": 24,
+  "Shared Dirtied Blocks": 0,
+  "Shared Written Blocks": 0,
+  "Local Hit Blocks": 0,
+  "Local Read Blocks": 0,
+  "Local Dirtied Blocks": 0,
+  "Local Written Blocks": 0,
+  "Temp Read Blocks": 0,
+  "Temp Written Blocks": 0
+ },
+ "Planning Time": 0.612,
+ "Triggers": [],
+ "JIT": {
+  "Functions": 24,
+  "Options": {
+   "Inlining": false,
+   "Optimization": false,
+   "Expressions": true,
+   "Deforming": true
+  },
+  "Timing": {
+   "Generation": {
+    "Deform": 0.35,
+    "Total": 0.765
+   },
+   "Inlining": 0.0,
+   "Optimization": 0.486,
+   "Emission": 7.803,
+   "Total": 9.054
+  }
+ },
+ "Execution Time": 383.392
+}

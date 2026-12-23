@@ -1,0 +1,219 @@
+{
+ "Plan": {
+  "Node Type": "Aggregate",
+  "Strategy": "Sorted",
+  "Partial Mode": "Simple",
+  "Parallel Aware": false,
+  "Async Capable": false,
+  "Startup Cost": 451904.43,
+  "Total Cost": 478420.62,
+  "Plan Rows": 190810,
+  "Plan Width": 48,
+  "Actual Startup Time": 1455.779,
+  "Actual Total Time": 1480.061,
+  "Actual Rows": 13.0,
+  "Actual Loops": 1,
+  "Disabled": false,
+  "Group Key": [
+   "(date_trunc('minute'::text, created_at))"
+  ],
+  "Shared Hit Blocks": 58,
+  "Shared Read Blocks": 152644,
+  "Shared Dirtied Blocks": 0,
+  "Shared Written Blocks": 0,
+  "Local Hit Blocks": 0,
+  "Local Read Blocks": 0,
+  "Local Dirtied Blocks": 0,
+  "Local Written Blocks": 0,
+  "Temp Read Blocks": 0,
+  "Temp Written Blocks": 0,
+  "Plans": [
+   {
+    "Node Type": "Gather Merge",
+    "Parent Relationship": "Outer",
+    "Parallel Aware": false,
+    "Async Capable": false,
+    "Startup Cost": 451904.43,
+    "Total Cost": 474127.39,
+    "Plan Rows": 190810,
+    "Plan Width": 16,
+    "Actual Startup Time": 1454.209,
+    "Actual Total Time": 1470.997,
+    "Actual Rows": 186685.0,
+    "Actual Loops": 1,
+    "Disabled": false,
+    "Workers Planned": 2,
+    "Workers Launched": 2,
+    "Shared Hit Blocks": 58,
+    "Shared Read Blocks": 152644,
+    "Shared Dirtied Blocks": 0,
+    "Shared Written Blocks": 0,
+    "Local Hit Blocks": 0,
+    "Local Read Blocks": 0,
+    "Local Dirtied Blocks": 0,
+    "Local Written Blocks": 0,
+    "Temp Read Blocks": 0,
+    "Temp Written Blocks": 0,
+    "Plans": [
+     {
+      "Node Type": "Sort",
+      "Parent Relationship": "Outer",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 450904.4,
+      "Total Cost": 451103.16,
+      "Plan Rows": 79504,
+      "Plan Width": 16,
+      "Actual Startup Time": 1447.464,
+      "Actual Total Time": 1449.42,
+      "Actual Rows": 62228.33,
+      "Actual Loops": 3,
+      "Disabled": false,
+      "Sort Key": [
+       "(date_trunc('minute'::text, created_at))"
+      ],
+      "Sort Method": "quicksort",
+      "Sort Space Used": 3478,
+      "Sort Space Type": "Memory",
+      "Shared Hit Blocks": 58,
+      "Shared Read Blocks": 152644,
+      "Shared Dirtied Blocks": 0,
+      "Shared Written Blocks": 0,
+      "Local Hit Blocks": 0,
+      "Local Read Blocks": 0,
+      "Local Dirtied Blocks": 0,
+      "Local Written Blocks": 0,
+      "Temp Read Blocks": 0,
+      "Temp Written Blocks": 0,
+      "Workers": [
+       {
+        "Worker Number": 0,
+        "Sort Method": "quicksort",
+        "Sort Space Used": 3475,
+        "Sort Space Type": "Memory"
+       },
+       {
+        "Worker Number": 1,
+        "Sort Method": "quicksort",
+        "Sort Space Used": 3490,
+        "Sort Space Type": "Memory"
+       }
+      ],
+      "Plans": [
+       {
+        "Node Type": "Bitmap Heap Scan",
+        "Parent Relationship": "Outer",
+        "Parallel Aware": true,
+        "Async Capable": false,
+        "Relation Name": "orders",
+        "Alias": "orders",
+        "Startup Cost": 4196.35,
+        "Total Cost": 444433.28,
+        "Plan Rows": 79504,
+        "Plan Width": 16,
+        "Actual Startup Time": 22.676,
+        "Actual Total Time": 1437.369,
+        "Actual Rows": 62228.33,
+        "Actual Loops": 3,
+        "Disabled": false,
+        "Recheck Cond": "(created_at > (now() - '01:00:00'::interval))",
+        "Rows Removed by Index Recheck": 2962803,
+        "Filter": "(status = 'PAID'::text)",
+        "Rows Removed by Filter": 11000,
+        "Exact Heap Blocks": 17358,
+        "Lossy Heap Blocks": 33170,
+        "Shared Hit Blocks": 42,
+        "Shared Read Blocks": 152644,
+        "Shared Dirtied Blocks": 0,
+        "Shared Written Blocks": 0,
+        "Local Hit Blocks": 0,
+        "Local Read Blocks": 0,
+        "Local Dirtied Blocks": 0,
+        "Local Written Blocks": 0,
+        "Temp Read Blocks": 0,
+        "Temp Written Blocks": 0,
+        "Workers": [
+         {
+          "Worker Number": 0,
+          "Exact Heap Blocks": 17468,
+          "Lossy Heap Blocks": 33257
+         },
+         {
+          "Worker Number": 1,
+          "Exact Heap Blocks": 17499,
+          "Lossy Heap Blocks": 33291
+         }
+        ],
+        "Plans": [
+         {
+          "Node Type": "Bitmap Index Scan",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Index Name": "orders_created_at_idx",
+          "Startup Cost": 0.0,
+          "Total Cost": 4148.65,
+          "Plan Rows": 224561,
+          "Plan Width": 0,
+          "Actual Startup Time": 22.23,
+          "Actual Total Time": 22.231,
+          "Actual Rows": 219685.0,
+          "Actual Loops": 1,
+          "Disabled": false,
+          "Index Cond": "(created_at > (now() - '01:00:00'::interval))",
+          "Index Searches": 1,
+          "Shared Hit Blocks": 2,
+          "Shared Read Blocks": 601,
+          "Shared Dirtied Blocks": 0,
+          "Shared Written Blocks": 0,
+          "Local Hit Blocks": 0,
+          "Local Read Blocks": 0,
+          "Local Dirtied Blocks": 0,
+          "Local Written Blocks": 0,
+          "Temp Read Blocks": 0,
+          "Temp Written Blocks": 0,
+          "Workers": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Planning": {
+  "Shared Hit Blocks": 114,
+  "Shared Read Blocks": 32,
+  "Shared Dirtied Blocks": 0,
+  "Shared Written Blocks": 0,
+  "Local Hit Blocks": 0,
+  "Local Read Blocks": 0,
+  "Local Dirtied Blocks": 0,
+  "Local Written Blocks": 0,
+  "Temp Read Blocks": 0,
+  "Temp Written Blocks": 0
+ },
+ "Planning Time": 1.123,
+ "Triggers": [],
+ "JIT": {
+  "Functions": 24,
+  "Options": {
+   "Inlining": false,
+   "Optimization": false,
+   "Expressions": true,
+   "Deforming": true
+  },
+  "Timing": {
+   "Generation": {
+    "Deform": 0.24,
+    "Total": 0.656
+   },
+   "Inlining": 0.0,
+   "Optimization": 0.553,
+   "Emission": 8.17,
+   "Total": 9.379
+  }
+ },
+ "Execution Time": 1487.634
+}

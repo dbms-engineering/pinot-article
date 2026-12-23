@@ -1,0 +1,613 @@
+ts,name,cpu,mem,memperc
+1798021850,HOST_free_plus_inactive_MB,5237
+1798021856,HOST_free_plus_inactive_MB,5160
+1798021862,HOST_free_plus_inactive_MB,4939
+1798021868,HOST_free_plus_inactive_MB,5037
+1798021875,HOST_free_plus_inactive_MB,4970
+1798021881,HOST_free_plus_inactive_MB,4856
+1798021887,HOST_free_plus_inactive_MB,4694
+1798021893,HOST_free_plus_inactive_MB,4703
+1798021899,HOST_free_plus_inactive_MB,4743
+1798021906,HOST_free_plus_inactive_MB,4719
+1798021912,HOST_free_plus_inactive_MB,4257
+1798021918,HOST_free_plus_inactive_MB,4223
+1798021925,HOST_free_plus_inactive_MB,4251
+1798021931,HOST_free_plus_inactive_MB,4207
+1798021937,HOST_free_plus_inactive_MB,4044
+1798021943,HOST_free_plus_inactive_MB,3869
+1798021949,HOST_free_plus_inactive_MB,3866
+1798021956,HOST_free_plus_inactive_MB,3788
+1798021962,HOST_free_plus_inactive_MB,3650
+1798021968,HOST_free_plus_inactive_MB,2821
+1798021975,HOST_free_plus_inactive_MB,2783
+1798022017,HOST_free_plus_inactive_MB,3096
+1798022023,HOST_free_plus_inactive_MB,3158
+1798022033,HOST_free_plus_inactive_MB,3475
+1798022040,HOST_free_plus_inactive_MB,3557
+1798022046,peak-sales-postgres-1,10.43%,146MiB / 1.465GiB,9.73%
+1798022046,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022046,peak-sales-kafka-1,9.26%,312.6MiB / 1GiB,30.53%
+1798022046,HOST_free_plus_inactive_MB,3382
+1798022053,peak-sales-postgres-1,0.01%,198.2MiB / 1.465GiB,13.21%
+1798022053,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022053,peak-sales-kafka-1,0.87%,359.3MiB / 1GiB,35.09%
+1798022053,HOST_free_plus_inactive_MB,3499
+1798022060,peak-sales-postgres-1,15.48%,239.4MiB / 1.465GiB,15.96%
+1798022060,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022060,peak-sales-kafka-1,24.40%,319.5MiB / 1GiB,31.20%
+1798022060,HOST_free_plus_inactive_MB,3515
+1798022067,peak-sales-pinot-1,382.09%,936MiB / 3.418GiB,26.74%
+1798022067,peak-sales-postgres-1,12.39%,313MiB / 1.465GiB,20.87%
+1798022067,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022067,peak-sales-kafka-1,9.25%,341.4MiB / 1GiB,33.34%
+1798022067,HOST_free_plus_inactive_MB,4003
+1798022074,peak-sales-pinot-1,15.99%,985.4MiB / 3.418GiB,28.15%
+1798022074,peak-sales-postgres-1,9.84%,386.4MiB / 1.465GiB,25.76%
+1798022074,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022074,peak-sales-kafka-1,4.69%,389.4MiB / 1GiB,38.03%
+1798022074,HOST_free_plus_inactive_MB,4006
+1798022081,peak-sales-pinot-1,17.99%,1005MiB / 3.418GiB,28.71%
+1798022081,peak-sales-postgres-1,10.47%,417.1MiB / 1.465GiB,27.81%
+1798022081,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022081,peak-sales-kafka-1,1.14%,321.3MiB / 1GiB,31.38%
+1798022081,HOST_free_plus_inactive_MB,3936
+1798022088,peak-sales-pinot-1,24.57%,1.008GiB / 3.418GiB,29.48%
+1798022088,peak-sales-postgres-1,11.25%,490.9MiB / 1.465GiB,32.73%
+1798022088,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022088,peak-sales-kafka-1,0.88%,320.4MiB / 1GiB,31.29%
+1798022088,HOST_free_plus_inactive_MB,3891
+1798022095,peak-sales-pinot-1,0.25%,1.043GiB / 3.418GiB,30.52%
+1798022095,peak-sales-postgres-1,0.48%,511.9MiB / 1.465GiB,34.13%
+1798022095,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022095,peak-sales-kafka-1,0.51%,320.5MiB / 1GiB,31.30%
+1798022095,HOST_free_plus_inactive_MB,4135
+1798022102,peak-sales-pinot-1,110.36%,1.121GiB / 3.418GiB,32.79%
+1798022102,peak-sales-postgres-1,11.77%,512.2MiB / 1.465GiB,34.15%
+1798022102,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022102,peak-sales-kafka-1,0.73%,320.6MiB / 1GiB,31.31%
+1798022102,HOST_free_plus_inactive_MB,3873
+1798022109,peak-sales-pinot-1,10.82%,1.16GiB / 3.418GiB,33.94%
+1798022109,peak-sales-postgres-1,9.56%,512.9MiB / 1.465GiB,34.20%
+1798022109,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022109,peak-sales-kafka-1,0.89%,321MiB / 1GiB,31.35%
+1798022109,HOST_free_plus_inactive_MB,4105
+1798022116,peak-sales-pinot-1,58.37%,1.172GiB / 3.418GiB,34.30%
+1798022116,peak-sales-postgres-1,4.67%,512.5MiB / 1.465GiB,34.16%
+1798022116,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022116,peak-sales-kafka-1,97.65%,416.7MiB / 1GiB,40.69%
+1798022116,HOST_free_plus_inactive_MB,3984
+1798022123,peak-sales-pinot-1,69.24%,1.199GiB / 3.418GiB,35.07%
+1798022123,peak-sales-postgres-1,13.63%,513.5MiB / 1.465GiB,34.23%
+1798022123,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022123,peak-sales-kafka-1,1.07%,322.3MiB / 1GiB,31.48%
+1798022123,HOST_free_plus_inactive_MB,4006
+1798022130,peak-sales-pinot-1,46.18%,1.235GiB / 3.418GiB,36.12%
+1798022130,peak-sales-postgres-1,10.80%,513.5MiB / 1.465GiB,34.23%
+1798022130,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022130,peak-sales-kafka-1,0.81%,323.1MiB / 1GiB,31.56%
+1798022130,HOST_free_plus_inactive_MB,3980
+1798022137,peak-sales-pinot-1,105.41%,1.25GiB / 3.418GiB,36.57%
+1798022137,peak-sales-postgres-1,9.53%,513.9MiB / 1.465GiB,34.26%
+1798022137,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022137,peak-sales-kafka-1,0.63%,323.1MiB / 1GiB,31.55%
+1798022137,HOST_free_plus_inactive_MB,4192
+1798022144,peak-sales-pinot-1,19.83%,1.267GiB / 3.418GiB,37.07%
+1798022144,peak-sales-postgres-1,18.44%,515.6MiB / 1.465GiB,34.37%
+1798022144,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022144,peak-sales-kafka-1,10.23%,346.5MiB / 1GiB,33.83%
+1798022144,HOST_free_plus_inactive_MB,4213
+1798022151,peak-sales-pinot-1,99.87%,1.269GiB / 3.418GiB,37.13%
+1798022151,peak-sales-postgres-1,14.82%,517.9MiB / 1.465GiB,34.52%
+1798022151,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022151,peak-sales-kafka-1,0.51%,324MiB / 1GiB,31.64%
+1798022151,HOST_free_plus_inactive_MB,4120
+1798022158,peak-sales-pinot-1,105.62%,1.287GiB / 3.418GiB,37.67%
+1798022158,peak-sales-postgres-1,18.18%,514.5MiB / 1.465GiB,34.30%
+1798022158,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022158,peak-sales-kafka-1,0.59%,325.5MiB / 1GiB,31.78%
+1798022158,HOST_free_plus_inactive_MB,4126
+1798022165,peak-sales-pinot-1,15.39%,1.321GiB / 3.418GiB,38.66%
+1798022165,peak-sales-postgres-1,10.87%,514.3MiB / 1.465GiB,34.28%
+1798022165,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022165,peak-sales-kafka-1,1.36%,325.1MiB / 1GiB,31.75%
+1798022165,HOST_free_plus_inactive_MB,4141
+1798022172,peak-sales-pinot-1,13.21%,1.359GiB / 3.418GiB,39.75%
+1798022172,peak-sales-postgres-1,10.48%,514.7MiB / 1.465GiB,34.31%
+1798022172,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022172,peak-sales-kafka-1,0.86%,325.8MiB / 1GiB,31.81%
+1798022172,HOST_free_plus_inactive_MB,4140
+1798022180,peak-sales-pinot-1,119.12%,1.372GiB / 3.418GiB,40.13%
+1798022180,peak-sales-postgres-1,5.40%,535.5MiB / 1.465GiB,35.70%
+1798022180,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022180,peak-sales-kafka-1,0.52%,326MiB / 1GiB,31.83%
+1798022180,HOST_free_plus_inactive_MB,4137
+1798022188,peak-sales-pinot-1,0.62%,1.357GiB / 3.418GiB,39.70%
+1798022188,peak-sales-postgres-1,11.71%,574.5MiB / 1.465GiB,38.30%
+1798022188,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022188,peak-sales-kafka-1,1.93%,329.1MiB / 1GiB,32.14%
+1798022188,HOST_free_plus_inactive_MB,4209
+1798022195,peak-sales-pinot-1,1.41%,1.357GiB / 3.418GiB,39.70%
+1798022195,peak-sales-postgres-1,11.38%,576.9MiB / 1.465GiB,38.46%
+1798022195,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022195,peak-sales-kafka-1,16.30%,353.5MiB / 1GiB,34.53%
+1798022195,HOST_free_plus_inactive_MB,4206
+1798022202,peak-sales-pinot-1,0.35%,1.357GiB / 3.418GiB,39.70%
+1798022202,peak-sales-postgres-1,14.45%,584.2MiB / 1.465GiB,38.95%
+1798022202,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022202,peak-sales-kafka-1,80.43%,329.7MiB / 1GiB,32.19%
+1798022202,HOST_free_plus_inactive_MB,4141
+1798022209,peak-sales-pinot-1,0.52%,1.357GiB / 3.418GiB,39.70%
+1798022209,peak-sales-postgres-1,10.02%,583.8MiB / 1.465GiB,38.92%
+1798022209,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022209,peak-sales-kafka-1,52.79%,330.6MiB / 1GiB,32.28%
+1798022209,HOST_free_plus_inactive_MB,4170
+1798022216,peak-sales-pinot-1,0.48%,1.357GiB / 3.418GiB,39.70%
+1798022216,peak-sales-postgres-1,9.15%,583MiB / 1.465GiB,38.86%
+1798022216,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022216,peak-sales-kafka-1,1.15%,330.4MiB / 1GiB,32.27%
+1798022216,HOST_free_plus_inactive_MB,4098
+1798022223,peak-sales-pinot-1,1.66%,1.357GiB / 3.418GiB,39.70%
+1798022223,peak-sales-postgres-1,9.17%,582.7MiB / 1.465GiB,38.84%
+1798022223,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022223,peak-sales-kafka-1,0.73%,330.9MiB / 1GiB,32.32%
+1798022223,HOST_free_plus_inactive_MB,4071
+1798022230,peak-sales-pinot-1,0.34%,1.357GiB / 3.418GiB,39.70%
+1798022230,peak-sales-postgres-1,8.29%,583.7MiB / 1.465GiB,38.91%
+1798022230,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022230,peak-sales-kafka-1,0.80%,331.5MiB / 1GiB,32.37%
+1798022230,HOST_free_plus_inactive_MB,4169
+1798022237,peak-sales-pinot-1,1.85%,1.357GiB / 3.418GiB,39.70%
+1798022237,peak-sales-postgres-1,6.10%,615.3MiB / 1.465GiB,41.02%
+1798022237,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022237,peak-sales-kafka-1,0.61%,331.7MiB / 1GiB,32.39%
+1798022237,HOST_free_plus_inactive_MB,4035
+1798022248,peak-sales-pinot-1,1.72%,1.357GiB / 3.418GiB,39.71%
+1798022248,peak-sales-postgres-1,0.04%,619.1MiB / 1.465GiB,41.27%
+1798022248,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022248,peak-sales-kafka-1,0.49%,334.9MiB / 1GiB,32.71%
+1798022248,HOST_free_plus_inactive_MB,4131
+1798022255,peak-sales-pinot-1,0.22%,1.357GiB / 3.418GiB,39.71%
+1798022255,peak-sales-postgres-1,4.19%,547.7MiB / 1.465GiB,36.51%
+1798022255,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022255,peak-sales-kafka-1,1.51%,336.7MiB / 1GiB,32.88%
+1798022255,HOST_free_plus_inactive_MB,4230
+1798022262,peak-sales-pinot-1,0.30%,1.357GiB / 3.418GiB,39.70%
+1798022262,peak-sales-postgres-1,1.41%,489.1MiB / 1.465GiB,32.61%
+1798022262,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022262,peak-sales-kafka-1,0.55%,334.1MiB / 1GiB,32.63%
+1798022262,HOST_free_plus_inactive_MB,4152
+1798022269,peak-sales-pinot-1,1.24%,1.357GiB / 3.418GiB,39.70%
+1798022269,peak-sales-postgres-1,0.04%,102.2MiB / 1.465GiB,6.81%
+1798022269,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022269,peak-sales-kafka-1,1.94%,336.6MiB / 1GiB,32.87%
+1798022269,peak-sales-connect-1,19.28%,45.05MiB / 1.465GiB,3.00%
+1798022269,HOST_free_plus_inactive_MB,4094
+1798022277,peak-sales-connect-1,292.10%,703MiB / 1.465GiB,46.86%
+1798022277,peak-sales-pinot-1,0.57%,1.357GiB / 3.418GiB,39.70%
+1798022277,peak-sales-postgres-1,0.02%,99.53MiB / 1.465GiB,6.64%
+1798022277,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022277,peak-sales-kafka-1,125.33%,434.5MiB / 1GiB,42.43%
+1798022277,HOST_free_plus_inactive_MB,4361
+1798022284,peak-sales-connect-1,40.29%,461.9MiB / 1.465GiB,30.79%
+1798022284,peak-sales-pinot-1,0.41%,1.357GiB / 3.418GiB,39.70%
+1798022284,peak-sales-postgres-1,1.82%,99.52MiB / 1.465GiB,6.63%
+1798022284,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022284,peak-sales-kafka-1,49.26%,510.8MiB / 1GiB,49.88%
+1798022284,HOST_free_plus_inactive_MB,4219
+1798022291,peak-sales-connect-1,300.30%,794.8MiB / 1.465GiB,52.99%
+1798022291,peak-sales-pinot-1,109.09%,1.385GiB / 3.418GiB,40.52%
+1798022291,peak-sales-postgres-1,8.80%,111.9MiB / 1.465GiB,7.46%
+1798022291,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022291,peak-sales-kafka-1,142.25%,533.2MiB / 1GiB,52.07%
+1798022291,HOST_free_plus_inactive_MB,4214
+1798022298,peak-sales-connect-1,231.86%,624.7MiB / 1.465GiB,41.65%
+1798022298,peak-sales-pinot-1,6.85%,1.553GiB / 3.418GiB,45.42%
+1798022298,peak-sales-postgres-1,2.51%,107.2MiB / 1.465GiB,7.15%
+1798022298,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022298,peak-sales-kafka-1,103.16%,660.7MiB / 1GiB,64.52%
+1798022298,HOST_free_plus_inactive_MB,4162
+1798022309,peak-sales-connect-1,42.50%,599.3MiB / 1.465GiB,39.95%
+1798022309,peak-sales-pinot-1,2.48%,1.769GiB / 3.418GiB,51.75%
+1798022309,peak-sales-postgres-1,3.21%,109.9MiB / 1.465GiB,7.33%
+1798022309,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022309,peak-sales-kafka-1,162.06%,691.4MiB / 1GiB,67.52%
+1798022309,HOST_free_plus_inactive_MB,4261
+1798022320,peak-sales-connect-1,62.44%,780MiB / 1.465GiB,52.00%
+1798022320,peak-sales-pinot-1,41.56%,1.757GiB / 3.418GiB,51.39%
+1798022320,peak-sales-postgres-1,1.92%,110.3MiB / 1.465GiB,7.35%
+1798022320,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022320,peak-sales-kafka-1,11.43%,651.4MiB / 1GiB,63.61%
+1798022320,HOST_free_plus_inactive_MB,4150
+1798022328,peak-sales-connect-1,0.26%,632.4MiB / 1.465GiB,42.16%
+1798022328,peak-sales-pinot-1,1.94%,1.674GiB / 3.418GiB,48.99%
+1798022328,peak-sales-postgres-1,0.03%,110.6MiB / 1.465GiB,7.37%
+1798022328,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022328,peak-sales-kafka-1,0.75%,655MiB / 1GiB,63.97%
+1798022328,HOST_free_plus_inactive_MB,4297
+1798022338,peak-sales-connect-1,176.30%,707.7MiB / 1.465GiB,47.18%
+1798022338,peak-sales-pinot-1,2.67%,1.715GiB / 3.418GiB,50.16%
+1798022338,peak-sales-postgres-1,0.02%,111.8MiB / 1.465GiB,7.45%
+1798022338,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022338,peak-sales-kafka-1,39.72%,683.1MiB / 1GiB,66.71%
+1798022338,HOST_free_plus_inactive_MB,4153
+1798022345,peak-sales-connect-1,168.70%,629MiB / 1.465GiB,41.94%
+1798022345,peak-sales-pinot-1,1.56%,1.773GiB / 3.418GiB,51.88%
+1798022345,peak-sales-postgres-1,8.86%,111.7MiB / 1.465GiB,7.45%
+1798022345,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022345,peak-sales-kafka-1,23.85%,619.3MiB / 1GiB,60.48%
+1798022345,HOST_free_plus_inactive_MB,4316
+1798022352,peak-sales-connect-1,37.31%,1.054GiB / 1.465GiB,71.98%
+1798022352,peak-sales-pinot-1,2.41%,1.774GiB / 3.418GiB,51.91%
+1798022352,peak-sales-postgres-1,3.62%,111.8MiB / 1.465GiB,7.46%
+1798022352,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022352,peak-sales-kafka-1,13.28%,625.1MiB / 1GiB,61.04%
+1798022352,HOST_free_plus_inactive_MB,4216
+1798022377,peak-sales-connect-1,141.52%,693.8MiB / 1.465GiB,46.25%
+1798022377,peak-sales-pinot-1,25.76%,1.813GiB / 3.418GiB,53.05%
+1798022377,peak-sales-postgres-1,6.01%,110.8MiB / 1.465GiB,7.39%
+1798022377,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022377,peak-sales-kafka-1,36.60%,685.6MiB / 1GiB,66.96%
+1798022377,HOST_free_plus_inactive_MB,4358
+1798022384,peak-sales-connect-1,112.84%,659.9MiB / 1.465GiB,43.99%
+1798022384,peak-sales-pinot-1,25.87%,1.852GiB / 3.418GiB,54.20%
+1798022384,peak-sales-postgres-1,6.41%,111MiB / 1.465GiB,7.40%
+1798022384,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022384,peak-sales-kafka-1,13.45%,628.3MiB / 1GiB,61.36%
+1798022384,HOST_free_plus_inactive_MB,4331
+1798022391,peak-sales-connect-1,5.11%,1008MiB / 1.465GiB,67.23%
+1798022391,peak-sales-pinot-1,0.42%,1.9GiB / 3.418GiB,55.60%
+1798022391,peak-sales-postgres-1,0.11%,112MiB / 1.465GiB,7.46%
+1798022391,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022391,peak-sales-kafka-1,0.21%,661.3MiB / 1GiB,64.58%
+1798022391,HOST_free_plus_inactive_MB,4246
+1798022398,peak-sales-connect-1,1.73%,656.6MiB / 1.465GiB,43.77%
+1798022398,peak-sales-pinot-1,0.45%,1.901GiB / 3.418GiB,55.61%
+1798022398,peak-sales-postgres-1,1.60%,113.1MiB / 1.465GiB,7.54%
+1798022398,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022398,peak-sales-kafka-1,2.82%,671.8MiB / 1GiB,65.60%
+1798022398,HOST_free_plus_inactive_MB,4151
+1798022405,peak-sales-connect-1,1.53%,793.9MiB / 1.465GiB,52.93%
+1798022405,peak-sales-pinot-1,1.49%,1.848GiB / 3.418GiB,54.08%
+1798022405,peak-sales-postgres-1,0.00%,109.3MiB / 1.465GiB,7.28%
+1798022405,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022405,peak-sales-kafka-1,0.96%,672.4MiB / 1GiB,65.67%
+1798022405,HOST_free_plus_inactive_MB,4289
+1798022412,peak-sales-connect-1,105.00%,1.09GiB / 1.465GiB,74.40%
+1798022412,peak-sales-pinot-1,157.90%,2.009GiB / 3.418GiB,58.79%
+1798022412,peak-sales-postgres-1,7.02%,132MiB / 1.465GiB,8.80%
+1798022412,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022412,peak-sales-kafka-1,36.03%,702.7MiB / 1GiB,68.62%
+1798022412,HOST_free_plus_inactive_MB,4368
+1798022419,peak-sales-connect-1,201.93%,669.2MiB / 1.465GiB,44.62%
+1798022419,peak-sales-pinot-1,30.78%,2.035GiB / 3.418GiB,59.55%
+1798022419,peak-sales-postgres-1,11.14%,132.4MiB / 1.465GiB,8.82%
+1798022419,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022419,peak-sales-kafka-1,1.31%,610.4MiB / 1GiB,59.61%
+1798022419,HOST_free_plus_inactive_MB,4348
+1798022426,peak-sales-connect-1,214.50%,1.2GiB / 1.465GiB,81.90%
+1798022426,peak-sales-pinot-1,38.96%,2.104GiB / 3.418GiB,61.55%
+1798022426,peak-sales-postgres-1,4.25%,133.8MiB / 1.465GiB,8.92%
+1798022426,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022426,peak-sales-kafka-1,15.83%,636MiB / 1GiB,62.11%
+1798022426,HOST_free_plus_inactive_MB,4368
+1798022433,peak-sales-connect-1,3.44%,805.9MiB / 1.465GiB,53.73%
+1798022433,peak-sales-pinot-1,0.40%,2.107GiB / 3.418GiB,61.65%
+1798022433,peak-sales-postgres-1,2.51%,103.2MiB / 1.465GiB,6.88%
+1798022433,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022433,peak-sales-kafka-1,7.70%,644.4MiB / 1GiB,62.93%
+1798022433,HOST_free_plus_inactive_MB,4375
+1798022440,peak-sales-connect-1,63.84%,1.039GiB / 1.465GiB,70.94%
+1798022440,peak-sales-pinot-1,39.50%,2.144GiB / 3.418GiB,62.73%
+1798022440,peak-sales-postgres-1,0.94%,103.8MiB / 1.465GiB,6.92%
+1798022440,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022440,peak-sales-kafka-1,4.46%,654.6MiB / 1GiB,63.93%
+1798022440,HOST_free_plus_inactive_MB,4459
+1798022447,peak-sales-connect-1,5.09%,766.8MiB / 1.465GiB,51.12%
+1798022447,peak-sales-pinot-1,1.36%,2.213GiB / 3.418GiB,64.76%
+1798022447,peak-sales-postgres-1,1.69%,103.1MiB / 1.465GiB,6.87%
+1798022447,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022447,peak-sales-kafka-1,6.12%,675.7MiB / 1GiB,65.99%
+1798022447,HOST_free_plus_inactive_MB,4494
+1798022454,peak-sales-connect-1,0.49%,639.6MiB / 1.465GiB,42.64%
+1798022454,peak-sales-pinot-1,0.37%,2.211GiB / 3.418GiB,64.70%
+1798022454,peak-sales-postgres-1,0.01%,100.6MiB / 1.465GiB,6.70%
+1798022454,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022454,peak-sales-kafka-1,0.89%,619.9MiB / 1GiB,60.54%
+1798022454,HOST_free_plus_inactive_MB,4467
+1798022461,peak-sales-connect-1,0.56%,661MiB / 1.465GiB,44.07%
+1798022461,peak-sales-pinot-1,38.30%,2.283GiB / 3.418GiB,66.80%
+1798022461,peak-sales-postgres-1,2.24%,105.2MiB / 1.465GiB,7.02%
+1798022461,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022461,peak-sales-kafka-1,5.07%,659.5MiB / 1GiB,64.40%
+1798022461,HOST_free_plus_inactive_MB,4378
+1798022468,peak-sales-connect-1,1.87%,661.1MiB / 1.465GiB,44.07%
+1798022468,peak-sales-pinot-1,76.71%,2.46GiB / 3.418GiB,71.98%
+1798022468,peak-sales-postgres-1,3.56%,107.4MiB / 1.465GiB,7.16%
+1798022468,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022468,peak-sales-kafka-1,10.86%,685.9MiB / 1GiB,66.98%
+1798022468,HOST_free_plus_inactive_MB,4427
+1798022475,peak-sales-connect-1,1.98%,661.1MiB / 1.465GiB,44.07%
+1798022475,peak-sales-pinot-1,156.19%,2.531GiB / 3.418GiB,74.04%
+1798022475,peak-sales-postgres-1,2.66%,123.3MiB / 1.465GiB,8.22%
+1798022475,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022475,peak-sales-kafka-1,4.47%,699.1MiB / 1GiB,68.27%
+1798022475,HOST_free_plus_inactive_MB,4417
+1798022482,peak-sales-connect-1,1.28%,661.2MiB / 1.465GiB,44.08%
+1798022482,peak-sales-pinot-1,43.05%,2.612GiB / 3.418GiB,76.41%
+1798022482,peak-sales-postgres-1,4.46%,196.4MiB / 1.465GiB,13.09%
+1798022482,peak-sales-bench-1,0.00%,1.977MiB / 7.75GiB,0.02%
+1798022482,peak-sales-kafka-1,1.84%,625.9MiB / 1GiB,61.12%
+1798022482,HOST_free_plus_inactive_MB,4396
+1798022489,peak-sales-connect-1,2.39%,661.2MiB / 1.465GiB,44.08%
+1798022489,peak-sales-pinot-1,35.81%,2.792GiB / 3.418GiB,81.68%
+1798022489,peak-sales-postgres-1,4.94%,102.4MiB / 1.465GiB,6.83%
+1798022489,peak-sales-bench-1,0.00%,1.984MiB / 7.75GiB,0.03%
+1798022489,peak-sales-kafka-1,8.96%,651.9MiB / 1GiB,63.67%
+1798022489,HOST_free_plus_inactive_MB,4454
+1798022496,peak-sales-connect-1,1.42%,661.3MiB / 1.465GiB,44.09%
+1798022496,peak-sales-pinot-1,1.48%,2.803GiB / 3.418GiB,82.00%
+1798022496,peak-sales-postgres-1,1.56%,103.2MiB / 1.465GiB,6.88%
+1798022496,peak-sales-bench-1,0.00%,1.984MiB / 7.75GiB,0.03%
+1798022496,peak-sales-kafka-1,0.56%,670.7MiB / 1GiB,65.50%
+1798022496,HOST_free_plus_inactive_MB,4374
+1798022503,peak-sales-connect-1,0.67%,619.4MiB / 1.465GiB,41.29%
+1798022503,peak-sales-pinot-1,24.40%,2.904GiB / 3.418GiB,84.97%
+1798022503,peak-sales-postgres-1,6.81%,103.9MiB / 1.465GiB,6.93%
+1798022503,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022503,peak-sales-kafka-1,7.54%,695.1MiB / 1GiB,67.88%
+1798022503,HOST_free_plus_inactive_MB,4504
+1798022510,peak-sales-connect-1,0.67%,619.4MiB / 1.465GiB,41.29%
+1798022510,peak-sales-pinot-1,61.80%,2.907GiB / 3.418GiB,85.05%
+1798022510,peak-sales-postgres-1,1.87%,106MiB / 1.465GiB,7.07%
+1798022510,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022510,peak-sales-kafka-1,2.25%,632.3MiB / 1GiB,61.75%
+1798022510,HOST_free_plus_inactive_MB,4481
+1798022517,peak-sales-connect-1,2.15%,619.4MiB / 1.465GiB,41.29%
+1798022517,peak-sales-pinot-1,72.53%,2.921GiB / 3.418GiB,85.45%
+1798022517,peak-sales-postgres-1,3.50%,108.2MiB / 1.465GiB,7.21%
+1798022517,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022517,peak-sales-kafka-1,15.25%,629.1MiB / 1GiB,61.44%
+1798022517,HOST_free_plus_inactive_MB,4438
+1798022524,peak-sales-connect-1,0.93%,619.4MiB / 1.465GiB,41.29%
+1798022524,peak-sales-pinot-1,272.09%,2.956GiB / 3.418GiB,86.50%
+1798022524,peak-sales-postgres-1,4.87%,108.8MiB / 1.465GiB,7.25%
+1798022524,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022524,peak-sales-kafka-1,66.54%,685.9MiB / 1GiB,66.98%
+1798022524,HOST_free_plus_inactive_MB,4398
+1798022531,peak-sales-connect-1,1.51%,619.4MiB / 1.465GiB,41.30%
+1798022531,peak-sales-pinot-1,149.96%,2.965GiB / 3.418GiB,86.74%
+1798022531,peak-sales-postgres-1,4.86%,111.1MiB / 1.465GiB,7.41%
+1798022531,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022531,peak-sales-kafka-1,43.35%,710.5MiB / 1GiB,69.38%
+1798022531,HOST_free_plus_inactive_MB,4365
+1798022543,peak-sales-connect-1,0.45%,619.5MiB / 1.465GiB,41.30%
+1798022543,peak-sales-pinot-1,0.39%,2.999GiB / 3.418GiB,87.74%
+1798022543,peak-sales-postgres-1,3.54%,112.8MiB / 1.465GiB,7.52%
+1798022543,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022543,peak-sales-kafka-1,12.63%,665.4MiB / 1GiB,64.98%
+1798022543,HOST_free_plus_inactive_MB,4423
+1798022550,peak-sales-connect-1,0.93%,619.5MiB / 1.465GiB,41.30%
+1798022550,peak-sales-pinot-1,82.31%,3.011GiB / 3.418GiB,88.09%
+1798022550,peak-sales-postgres-1,1.80%,112.7MiB / 1.465GiB,7.51%
+1798022550,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022550,peak-sales-kafka-1,2.60%,637MiB / 1GiB,62.21%
+1798022550,HOST_free_plus_inactive_MB,4343
+1798022557,peak-sales-connect-1,2.09%,619.6MiB / 1.465GiB,41.30%
+1798022557,peak-sales-pinot-1,132.51%,3.045GiB / 3.418GiB,89.08%
+1798022557,peak-sales-postgres-1,0.02%,112.5MiB / 1.465GiB,7.50%
+1798022557,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022557,peak-sales-kafka-1,2.51%,648.7MiB / 1GiB,63.35%
+1798022557,HOST_free_plus_inactive_MB,4356
+1798022564,peak-sales-connect-1,1.32%,619.6MiB / 1.465GiB,41.30%
+1798022564,peak-sales-pinot-1,109.05%,3.072GiB / 3.418GiB,89.87%
+1798022564,peak-sales-postgres-1,1.75%,112.2MiB / 1.465GiB,7.48%
+1798022564,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022564,peak-sales-kafka-1,5.02%,661.2MiB / 1GiB,64.57%
+1798022564,HOST_free_plus_inactive_MB,4367
+1798022571,peak-sales-connect-1,1.40%,619.6MiB / 1.465GiB,41.31%
+1798022571,peak-sales-pinot-1,176.06%,3.073GiB / 3.418GiB,89.92%
+1798022571,peak-sales-postgres-1,0.02%,112.2MiB / 1.465GiB,7.48%
+1798022571,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022571,peak-sales-kafka-1,4.10%,669.1MiB / 1GiB,65.34%
+1798022571,HOST_free_plus_inactive_MB,4357
+1798022578,peak-sales-connect-1,1.92%,619.6MiB / 1.465GiB,41.31%
+1798022578,peak-sales-pinot-1,166.46%,3.103GiB / 3.418GiB,90.79%
+1798022578,peak-sales-postgres-1,2.12%,112.1MiB / 1.465GiB,7.47%
+1798022578,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022578,peak-sales-kafka-1,3.55%,674.1MiB / 1GiB,65.83%
+1798022578,HOST_free_plus_inactive_MB,4322
+1798022585,peak-sales-connect-1,1.05%,619.7MiB / 1.465GiB,41.31%
+1798022585,peak-sales-pinot-1,192.98%,3.132GiB / 3.418GiB,91.62%
+1798022585,peak-sales-postgres-1,0.01%,112MiB / 1.465GiB,7.47%
+1798022585,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022585,peak-sales-kafka-1,3.70%,683.1MiB / 1GiB,66.71%
+1798022585,HOST_free_plus_inactive_MB,4385
+1798022592,peak-sales-connect-1,0.48%,619.7MiB / 1.465GiB,41.31%
+1798022592,peak-sales-pinot-1,167.96%,3.14GiB / 3.418GiB,91.88%
+1798022592,peak-sales-postgres-1,1.97%,112.4MiB / 1.465GiB,7.49%
+1798022592,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022592,peak-sales-kafka-1,2.89%,680.6MiB / 1GiB,66.47%
+1798022592,HOST_free_plus_inactive_MB,4411
+1798022599,peak-sales-connect-1,0.58%,619.6MiB / 1.465GiB,41.31%
+1798022599,peak-sales-pinot-1,166.61%,3.171GiB / 3.418GiB,92.78%
+1798022599,peak-sales-postgres-1,1.69%,111.7MiB / 1.465GiB,7.45%
+1798022599,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022599,peak-sales-kafka-1,2.63%,688.3MiB / 1GiB,67.21%
+1798022599,HOST_free_plus_inactive_MB,4325
+1798022608,peak-sales-connect-1,0.57%,620.8MiB / 1.465GiB,41.39%
+1798022608,peak-sales-pinot-1,98.03%,3.219GiB / 3.418GiB,94.18%
+1798022608,peak-sales-postgres-1,0.02%,111.6MiB / 1.465GiB,7.44%
+1798022608,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022608,peak-sales-kafka-1,110.32%,782MiB / 1GiB,76.37%
+1798022608,HOST_free_plus_inactive_MB,4461
+1798022615,peak-sales-connect-1,0.49%,621.3MiB / 1.465GiB,41.42%
+1798022615,peak-sales-pinot-1,165.45%,3.242GiB / 3.418GiB,94.86%
+1798022615,peak-sales-postgres-1,0.01%,111.6MiB / 1.465GiB,7.44%
+1798022615,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022615,peak-sales-kafka-1,109.09%,785.6MiB / 1GiB,76.72%
+1798022615,HOST_free_plus_inactive_MB,4470
+1798022621,peak-sales-connect-1,2.37%,620.8MiB / 1.465GiB,41.39%
+1798022621,peak-sales-pinot-1,163.37%,3.265GiB / 3.418GiB,95.52%
+1798022621,peak-sales-postgres-1,1.73%,111.6MiB / 1.465GiB,7.44%
+1798022621,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022621,peak-sales-kafka-1,9.78%,691.6MiB / 1GiB,67.54%
+1798022621,HOST_free_plus_inactive_MB,4399
+1798022628,peak-sales-connect-1,0.39%,620.8MiB / 1.465GiB,41.39%
+1798022628,peak-sales-pinot-1,18.31%,3.283GiB / 3.418GiB,96.06%
+1798022628,peak-sales-postgres-1,0.02%,111.6MiB / 1.465GiB,7.44%
+1798022628,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022628,peak-sales-kafka-1,0.84%,691.9MiB / 1GiB,67.57%
+1798022628,HOST_free_plus_inactive_MB,4473
+1798022635,peak-sales-connect-1,1.31%,620.9MiB / 1.465GiB,41.39%
+1798022635,peak-sales-pinot-1,3.73%,3.265GiB / 3.418GiB,95.51%
+1798022635,peak-sales-postgres-1,0.02%,111.7MiB / 1.465GiB,7.44%
+1798022635,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022635,peak-sales-kafka-1,2.94%,692MiB / 1GiB,67.57%
+1798022635,HOST_free_plus_inactive_MB,4505
+1798022642,peak-sales-connect-1,3.50%,620.9MiB / 1.465GiB,41.39%
+1798022642,peak-sales-pinot-1,2.98%,3.265GiB / 3.418GiB,95.51%
+1798022642,peak-sales-postgres-1,4.08%,111.6MiB / 1.465GiB,7.44%
+1798022642,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022642,peak-sales-kafka-1,3.16%,692MiB / 1GiB,67.58%
+1798022642,HOST_free_plus_inactive_MB,4344
+1798022649,peak-sales-connect-1,9.35%,621.2MiB / 1.465GiB,41.41%
+1798022649,peak-sales-pinot-1,3.38%,3.265GiB / 3.418GiB,95.51%
+1798022649,peak-sales-postgres-1,0.02%,111.6MiB / 1.465GiB,7.44%
+1798022649,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022649,peak-sales-kafka-1,2.66%,692.4MiB / 1GiB,67.62%
+1798022649,HOST_free_plus_inactive_MB,4438
+1798022656,peak-sales-connect-1,1.40%,621MiB / 1.465GiB,41.40%
+1798022656,peak-sales-pinot-1,1.97%,3.265GiB / 3.418GiB,95.52%
+1798022656,peak-sales-postgres-1,1.67%,111.6MiB / 1.465GiB,7.44%
+1798022656,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022656,peak-sales-kafka-1,92.94%,695.2MiB / 1GiB,67.89%
+1798022656,HOST_free_plus_inactive_MB,4351
+1798022663,peak-sales-connect-1,3.15%,621.3MiB / 1.465GiB,41.42%
+1798022663,peak-sales-pinot-1,1.16%,3.265GiB / 3.418GiB,95.51%
+1798022663,peak-sales-postgres-1,0.74%,111.6MiB / 1.465GiB,7.44%
+1798022663,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022663,peak-sales-kafka-1,4.07%,692.7MiB / 1GiB,67.65%
+1798022663,HOST_free_plus_inactive_MB,4416
+1798022670,peak-sales-connect-1,1.35%,621MiB / 1.465GiB,41.40%
+1798022670,peak-sales-pinot-1,3.70%,3.265GiB / 3.418GiB,95.52%
+1798022670,peak-sales-postgres-1,0.02%,111.6MiB / 1.465GiB,7.44%
+1798022670,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022670,peak-sales-kafka-1,6.47%,694MiB / 1GiB,67.78%
+1798022670,HOST_free_plus_inactive_MB,4433
+1798022677,peak-sales-connect-1,1.37%,621.1MiB / 1.465GiB,41.41%
+1798022677,peak-sales-pinot-1,1.34%,3.265GiB / 3.418GiB,95.51%
+1798022677,peak-sales-postgres-1,3.51%,111.7MiB / 1.465GiB,7.44%
+1798022677,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022677,peak-sales-kafka-1,3.01%,692.9MiB / 1GiB,67.66%
+1798022677,HOST_free_plus_inactive_MB,4369
+1798022684,peak-sales-connect-1,1.09%,621.2MiB / 1.465GiB,41.41%
+1798022684,peak-sales-pinot-1,1.53%,3.265GiB / 3.418GiB,95.51%
+1798022684,peak-sales-postgres-1,0.03%,111.6MiB / 1.465GiB,7.44%
+1798022684,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022684,peak-sales-kafka-1,3.03%,692.9MiB / 1GiB,67.66%
+1798022684,HOST_free_plus_inactive_MB,4269
+1798022691,peak-sales-connect-1,1.26%,621.2MiB / 1.465GiB,41.41%
+1798022691,peak-sales-pinot-1,2.00%,3.265GiB / 3.418GiB,95.52%
+1798022691,peak-sales-postgres-1,3.53%,111.7MiB / 1.465GiB,7.44%
+1798022691,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022691,peak-sales-kafka-1,7.63%,708.5MiB / 1GiB,69.19%
+1798022691,HOST_free_plus_inactive_MB,4294
+1798022698,peak-sales-connect-1,1.03%,621.2MiB / 1.465GiB,41.41%
+1798022698,peak-sales-pinot-1,1.02%,3.265GiB / 3.418GiB,95.52%
+1798022698,peak-sales-postgres-1,3.37%,111.6MiB / 1.465GiB,7.44%
+1798022698,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022698,peak-sales-kafka-1,56.28%,693.1MiB / 1GiB,67.69%
+1798022698,HOST_free_plus_inactive_MB,4366
+1798022705,peak-sales-connect-1,0.41%,621.2MiB / 1.465GiB,41.41%
+1798022705,peak-sales-pinot-1,0.44%,3.265GiB / 3.418GiB,95.52%
+1798022705,peak-sales-postgres-1,7.16%,151.8MiB / 1.465GiB,10.12%
+1798022705,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022705,peak-sales-kafka-1,1.11%,697.9MiB / 1GiB,68.15%
+1798022705,HOST_free_plus_inactive_MB,4268
+1798022712,peak-sales-connect-1,3.41%,621.3MiB / 1.465GiB,41.42%
+1798022712,peak-sales-pinot-1,2.06%,3.265GiB / 3.418GiB,95.53%
+1798022712,peak-sales-postgres-1,7.35%,150.7MiB / 1.465GiB,10.05%
+1798022712,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022712,peak-sales-kafka-1,2.55%,693.4MiB / 1GiB,67.71%
+1798022712,HOST_free_plus_inactive_MB,4337
+1798022719,peak-sales-connect-1,0.45%,621.4MiB / 1.465GiB,41.42%
+1798022719,peak-sales-pinot-1,1.23%,3.265GiB / 3.418GiB,95.53%
+1798022719,peak-sales-postgres-1,7.16%,146.2MiB / 1.465GiB,9.75%
+1798022719,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022719,peak-sales-kafka-1,0.95%,693.7MiB / 1GiB,67.75%
+1798022719,HOST_free_plus_inactive_MB,4437
+1798022726,peak-sales-connect-1,2.37%,621.4MiB / 1.465GiB,41.42%
+1798022726,peak-sales-pinot-1,1.20%,3.266GiB / 3.418GiB,95.55%
+1798022726,peak-sales-postgres-1,3.72%,110MiB / 1.465GiB,7.33%
+1798022726,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022726,peak-sales-kafka-1,6.91%,636.4MiB / 1GiB,62.15%
+1798022726,HOST_free_plus_inactive_MB,4567
+1798022734,peak-sales-connect-1,7.00%,621.6MiB / 1.465GiB,41.44%
+1798022734,peak-sales-pinot-1,0.61%,3.266GiB / 3.418GiB,95.56%
+1798022734,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022734,peak-sales-kafka-1,35.66%,671.9MiB / 1GiB,65.62%
+1798022734,peak-sales-postgres-1,0.03%,35.05MiB / 1.465GiB,2.34%
+1798022734,HOST_free_plus_inactive_MB,4526
+1798022741,peak-sales-replica-1,1.33%,23.97MiB / 1.465GiB,1.60%
+1798022741,peak-sales-postgres-1,1.52%,39.05MiB / 1.465GiB,2.60%
+1798022741,peak-sales-connect-1,0.32%,621.6MiB / 1.465GiB,41.44%
+1798022741,peak-sales-pinot-1,0.65%,3.266GiB / 3.418GiB,95.56%
+1798022741,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022741,peak-sales-kafka-1,0.76%,633MiB / 1GiB,61.82%
+1798022741,HOST_free_plus_inactive_MB,4527
+1798022748,peak-sales-replica-1,1.42%,23.96MiB / 1.465GiB,1.60%
+1798022748,peak-sales-postgres-1,1.56%,40.37MiB / 1.465GiB,2.69%
+1798022748,peak-sales-connect-1,1.09%,622.1MiB / 1.465GiB,41.47%
+1798022748,peak-sales-pinot-1,0.49%,3.266GiB / 3.418GiB,95.56%
+1798022748,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022748,peak-sales-kafka-1,0.77%,632.7MiB / 1GiB,61.79%
+1798022748,HOST_free_plus_inactive_MB,4639
+1798022755,peak-sales-replica-1,0.12%,24.07MiB / 1.465GiB,1.60%
+1798022755,peak-sales-postgres-1,0.25%,42.02MiB / 1.465GiB,2.80%
+1798022755,peak-sales-connect-1,7.66%,621.7MiB / 1.465GiB,41.44%
+1798022755,peak-sales-pinot-1,1.74%,3.266GiB / 3.418GiB,95.56%
+1798022755,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022755,peak-sales-kafka-1,3.77%,636MiB / 1GiB,62.11%
+1798022755,HOST_free_plus_inactive_MB,4630
+1798022762,peak-sales-replica-1,1.76%,26.14MiB / 1.465GiB,1.74%
+1798022762,peak-sales-postgres-1,2.04%,44.51MiB / 1.465GiB,2.97%
+1798022762,peak-sales-connect-1,40.03%,605.1MiB / 1.465GiB,40.34%
+1798022762,peak-sales-pinot-1,1.88%,3.267GiB / 3.418GiB,95.58%
+1798022762,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022762,peak-sales-kafka-1,58.79%,644.1MiB / 1GiB,62.90%
+1798022762,HOST_free_plus_inactive_MB,4519
+1798022769,peak-sales-replica-1,2.46%,25.59MiB / 1.465GiB,1.71%
+1798022769,peak-sales-postgres-1,3.23%,44.68MiB / 1.465GiB,2.98%
+1798022769,peak-sales-connect-1,7.89%,605.6MiB / 1.465GiB,40.37%
+1798022769,peak-sales-pinot-1,0.52%,3.267GiB / 3.418GiB,95.58%
+1798022769,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022769,peak-sales-kafka-1,7.86%,650.2MiB / 1GiB,63.50%
+1798022769,HOST_free_plus_inactive_MB,4552
+1798022776,peak-sales-replica-1,1.82%,19.07MiB / 1.465GiB,1.27%
+1798022776,peak-sales-postgres-1,3.83%,52.84MiB / 1.465GiB,3.52%
+1798022776,peak-sales-connect-1,8.02%,605.6MiB / 1.465GiB,40.37%
+1798022776,peak-sales-pinot-1,1.31%,3.269GiB / 3.418GiB,95.64%
+1798022776,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022776,peak-sales-kafka-1,0.73%,649.8MiB / 1GiB,63.46%
+1798022776,HOST_free_plus_inactive_MB,4454
+1798022783,peak-sales-replica-1,1.53%,81.36MiB / 1.465GiB,5.42%
+1798022783,peak-sales-postgres-1,1.87%,53.09MiB / 1.465GiB,3.54%
+1798022783,peak-sales-connect-1,0.44%,605.6MiB / 1.465GiB,40.37%
+1798022783,peak-sales-pinot-1,1.24%,3.269GiB / 3.418GiB,95.63%
+1798022783,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022783,peak-sales-kafka-1,1.13%,649.9MiB / 1GiB,63.46%
+1798022783,HOST_free_plus_inactive_MB,4565
+1798022790,peak-sales-replica-1,0.05%,50.61MiB / 1.465GiB,3.37%
+1798022790,peak-sales-postgres-1,0.61%,52.45MiB / 1.465GiB,3.50%
+1798022790,peak-sales-connect-1,1.32%,605.6MiB / 1.465GiB,40.37%
+1798022790,peak-sales-pinot-1,1.66%,3.272GiB / 3.418GiB,95.72%
+1798022790,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022790,peak-sales-kafka-1,2.66%,649.9MiB / 1GiB,63.46%
+1798022790,HOST_free_plus_inactive_MB,4505
+1798022797,peak-sales-replica-1,2.39%,50.81MiB / 1.465GiB,3.39%
+1798022797,peak-sales-postgres-1,3.81%,53.25MiB / 1.465GiB,3.55%
+1798022797,peak-sales-connect-1,3.12%,606.9MiB / 1.465GiB,40.46%
+1798022797,peak-sales-pinot-1,1.19%,3.276GiB / 3.418GiB,95.85%
+1798022797,peak-sales-bench-1,0.00%,700KiB / 7.75GiB,0.01%
+1798022797,peak-sales-kafka-1,2.43%,649.9MiB / 1GiB,63.47%
+1798022797,HOST_free_plus_inactive_MB,4610

@@ -1,0 +1,7 @@
+# full-table comparison after the initial load, status|count|sum(amount_cents), 10000000 rows
+## PostgreSQL
+FAILED|1498964|150597795079
+PAID|8501036|854240042582
+## Pinot
+FAILED|1498964|150597795079
+PAID|8501036|854240042582

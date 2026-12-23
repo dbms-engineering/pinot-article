@@ -1,0 +1,1391 @@
+{
+ "rows": 10000000,
+ "panels": {
+  "sales-per-minute": {
+   "primary": {
+    "p50": 554.224,
+    "p95": 660.18,
+    "all_ms": [
+     555.371,
+     541.687,
+     565.597,
+     564.078,
+     549.384,
+     660.18,
+     543.866,
+     546.691,
+     554.224,
+     574.888,
+     547.752,
+     537.515,
+     555.204,
+     545.981,
+     683.496,
+     566.812,
+     571.029,
+     528.02,
+     561.77,
+     550.769
+    ]
+   },
+   "replica": {
+    "p50": 385.774,
+    "p95": 491.124,
+    "all_ms": [
+     493.801,
+     388.183,
+     382.98,
+     373.902,
+     371.21,
+     491.124,
+     389.151,
+     375.54,
+     378.429,
+     388.137,
+     400.845,
+     389.62,
+     378.461,
+     382.939,
+     385.774,
+     389.268,
+     484.896,
+     404.488,
+     375.912,
+     383.392
+    ]
+   },
+   "pinot": {
+    "p50": 12,
+    "p95": 371,
+    "all_ms": [
+     265,
+     330,
+     383,
+     371,
+     105,
+     117,
+     20,
+     11,
+     40,
+     10,
+     10,
+     9,
+     10,
+     73,
+     12,
+     10,
+     8,
+     29,
+     8,
+     8
+    ]
+   }
+  },
+  "payment-success": {
+   "primary": {
+    "p50": 0.028,
+    "p95": 0.059,
+    "all_ms": [
+     0.049,
+     0.05,
+     0.025,
+     0.027,
+     0.028,
+     0.028,
+     0.029,
+     0.028,
+     0.027,
+     0.027,
+     0.029,
+     0.027,
+     0.03,
+     0.029,
+     0.054,
+     0.059,
+     0.039,
+     0.059,
+     0.025,
+     0.027
+    ]
+   },
+   "replica": {
+    "p50": 0.029,
+    "p95": 0.037,
+    "all_ms": [
+     0.026,
+     0.029,
+     0.027,
+     0.032,
+     0.028,
+     0.028,
+     0.032,
+     0.034,
+     0.037,
+     0.028,
+     0.028,
+     0.054,
+     0.029,
+     0.029,
+     0.031,
+     0.028,
+     0.03,
+     0.031,
+     0.031,
+     0.035
+    ]
+   },
+   "pinot": {
+    "p50": 2,
+    "p95": 2,
+    "all_ms": [
+     2,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ]
+   }
+  },
+  "top-categories": {
+   "primary": {
+    "p50": 923.599,
+    "p95": 988.627,
+    "all_ms": [
+     992.691,
+     969.428,
+     912.501,
+     942.698,
+     889.993,
+     896.677,
+     931.36,
+     988.627,
+     904.678,
+     963.422,
+     910.89,
+     938.41,
+     895.527,
+     986.949,
+     923.599,
+     902.979,
+     900.287,
+     931.257,
+     892.727,
+     958.092
+    ]
+   },
+   "replica": {
+    "p50": 605.183,
+    "p95": 651.616,
+    "all_ms": [
+     890.606,
+     651.616,
+     599.243,
+     612.639,
+     610.474,
+     633.67,
+     605.183,
+     611.946,
+     598.868,
+     590.368,
+     594.278,
+     613.074,
+     640.156,
+     611.583,
+     593.059,
+     596.872,
+     606.519,
+     599.675,
+     601.012,
+     597.897
+    ]
+   },
+   "pinot": {
+    "p50": 86,
+    "p95": 98,
+    "all_ms": [
+     86,
+     88,
+     98,
+     106,
+     87,
+     93,
+     84,
+     86,
+     38,
+     88,
+     85,
+     95,
+     84,
+     36,
+     86,
+     78,
+     89,
+     35,
+     79,
+     84
+    ]
+   }
+  }
+ },
+ "capacity_qps": {
+  "primary": 0.97319,
+  "replica": 1.619783,
+  "pinot": 41.55
+ },
+ "postgres_bytes": {
+  "table": 903774208,
+  "indexes": 449273856
+ },
+ "pinot_size": {
+  "tableName": "orders",
+  "reportedSizeInBytes": 494492913,
+  "estimatedSizeInBytes": 494492913,
+  "reportedSizePerReplicaInBytes": 494492913,
+  "offlineSegments": null,
+  "realtimeSegments": {
+   "reportedSizeInBytes": 494492913,
+   "estimatedSizeInBytes": 494492913,
+   "missingSegments": 4,
+   "reportedSizePerReplicaInBytes": 494492913,
+   "segments": {
+    "orders__3__1__20261223T1057Z": {
+     "reportedSizeInBytes": 5045372,
+     "estimatedSizeInBytes": 5045372,
+     "maxReportedSizePerReplicaInBytes": 5045372,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__1__20261223T1057Z",
+       "diskSizeInBytes": 5045372
+      }
+     }
+    },
+    "orders__3__15__20261223T1102Z": {
+     "reportedSizeInBytes": 5046778,
+     "estimatedSizeInBytes": 5046778,
+     "maxReportedSizePerReplicaInBytes": 5046778,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__15__20261223T1102Z",
+       "diskSizeInBytes": 5046778
+      }
+     }
+    },
+    "orders__3__18__20261223T1102Z": {
+     "reportedSizeInBytes": 5045569,
+     "estimatedSizeInBytes": 5045569,
+     "maxReportedSizePerReplicaInBytes": 5045569,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__18__20261223T1102Z",
+       "diskSizeInBytes": 5045569
+      }
+     }
+    },
+    "orders__1__6__20261223T1100Z": {
+     "reportedSizeInBytes": 5044214,
+     "estimatedSizeInBytes": 5044214,
+     "maxReportedSizePerReplicaInBytes": 5044214,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__6__20261223T1100Z",
+       "diskSizeInBytes": 5044214
+      }
+     }
+    },
+    "orders__1__9__20261223T1100Z": {
+     "reportedSizeInBytes": 5045247,
+     "estimatedSizeInBytes": 5045247,
+     "maxReportedSizePerReplicaInBytes": 5045247,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__9__20261223T1100Z",
+       "diskSizeInBytes": 5045247
+      }
+     }
+    },
+    "orders__2__3__20261223T1058Z": {
+     "reportedSizeInBytes": 5046030,
+     "estimatedSizeInBytes": 5046030,
+     "maxReportedSizePerReplicaInBytes": 5046030,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__3__20261223T1058Z",
+       "diskSizeInBytes": 5046030
+      }
+     }
+    },
+    "orders__0__4__20261223T1059Z": {
+     "reportedSizeInBytes": 5045054,
+     "estimatedSizeInBytes": 5045054,
+     "maxReportedSizePerReplicaInBytes": 5045054,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__4__20261223T1059Z",
+       "diskSizeInBytes": 5045054
+      }
+     }
+    },
+    "orders__1__12__20261223T1101Z": {
+     "reportedSizeInBytes": 5045841,
+     "estimatedSizeInBytes": 5045841,
+     "maxReportedSizePerReplicaInBytes": 5045841,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__12__20261223T1101Z",
+       "diskSizeInBytes": 5045841
+      }
+     }
+    },
+    "orders__1__2__20261223T1058Z": {
+     "reportedSizeInBytes": 5045981,
+     "estimatedSizeInBytes": 5045981,
+     "maxReportedSizePerReplicaInBytes": 5045981,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__2__20261223T1058Z",
+       "diskSizeInBytes": 5045981
+      }
+     }
+    },
+    "orders__2__7__20261223T1100Z": {
+     "reportedSizeInBytes": 5045190,
+     "estimatedSizeInBytes": 5045190,
+     "maxReportedSizePerReplicaInBytes": 5045190,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__7__20261223T1100Z",
+       "diskSizeInBytes": 5045190
+      }
+     }
+    },
+    "orders__2__15__20261223T1102Z": {
+     "reportedSizeInBytes": 5045393,
+     "estimatedSizeInBytes": 5045393,
+     "maxReportedSizePerReplicaInBytes": 5045393,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__15__20261223T1102Z",
+       "diskSizeInBytes": 5045393
+      }
+     }
+    },
+    "orders__2__18__20261223T1102Z": {
+     "reportedSizeInBytes": 5045913,
+     "estimatedSizeInBytes": 5045913,
+     "maxReportedSizePerReplicaInBytes": 5045913,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__18__20261223T1102Z",
+       "diskSizeInBytes": 5045913
+      }
+     }
+    },
+    "orders__1__20__20261223T1102Z": {
+     "reportedSizeInBytes": 5044793,
+     "estimatedSizeInBytes": 5044793,
+     "maxReportedSizePerReplicaInBytes": 5044793,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__20__20261223T1102Z",
+       "diskSizeInBytes": 5044793
+      }
+     }
+    },
+    "orders__1__23__20261223T1102Z": {
+     "reportedSizeInBytes": 5046145,
+     "estimatedSizeInBytes": 5046145,
+     "maxReportedSizePerReplicaInBytes": 5046145,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__23__20261223T1102Z",
+       "diskSizeInBytes": 5046145
+      }
+     }
+    },
+    "orders__3__8__20261223T1100Z": {
+     "reportedSizeInBytes": 5045534,
+     "estimatedSizeInBytes": 5045534,
+     "maxReportedSizePerReplicaInBytes": 5045534,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__8__20261223T1100Z",
+       "diskSizeInBytes": 5045534
+      }
+     }
+    },
+    "orders__1__5__20261223T1059Z": {
+     "reportedSizeInBytes": 5044326,
+     "estimatedSizeInBytes": 5044326,
+     "maxReportedSizePerReplicaInBytes": 5044326,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__5__20261223T1059Z",
+       "diskSizeInBytes": 5044326
+      }
+     }
+    },
+    "orders__3__20__20261223T1102Z": {
+     "reportedSizeInBytes": 5045433,
+     "estimatedSizeInBytes": 5045433,
+     "maxReportedSizePerReplicaInBytes": 5045433,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__20__20261223T1102Z",
+       "diskSizeInBytes": 5045433
+      }
+     }
+    },
+    "orders__3__23__20261223T1102Z": {
+     "reportedSizeInBytes": 5046097,
+     "estimatedSizeInBytes": 5046097,
+     "maxReportedSizePerReplicaInBytes": 5046097,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__23__20261223T1102Z",
+       "diskSizeInBytes": 5046097
+      }
+     }
+    },
+    "orders__1__0__20261223T1057Z": {
+     "reportedSizeInBytes": 5046602,
+     "estimatedSizeInBytes": 5046602,
+     "maxReportedSizePerReplicaInBytes": 5046602,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__0__20261223T1057Z",
+       "diskSizeInBytes": 5046602
+      }
+     }
+    },
+    "orders__2__0__20261223T1057Z": {
+     "reportedSizeInBytes": 5046010,
+     "estimatedSizeInBytes": 5046010,
+     "maxReportedSizePerReplicaInBytes": 5046010,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__0__20261223T1057Z",
+       "diskSizeInBytes": 5046010
+      }
+     }
+    },
+    "orders__2__12__20261223T1101Z": {
+     "reportedSizeInBytes": 5045457,
+     "estimatedSizeInBytes": 5045457,
+     "maxReportedSizePerReplicaInBytes": 5045457,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__12__20261223T1101Z",
+       "diskSizeInBytes": 5045457
+      }
+     }
+    },
+    "orders__1__18__20261223T1102Z": {
+     "reportedSizeInBytes": 5046425,
+     "estimatedSizeInBytes": 5046425,
+     "maxReportedSizePerReplicaInBytes": 5046425,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__18__20261223T1102Z",
+       "diskSizeInBytes": 5046425
+      }
+     }
+    },
+    "orders__1__15__20261223T1102Z": {
+     "reportedSizeInBytes": 5046273,
+     "estimatedSizeInBytes": 5046273,
+     "maxReportedSizePerReplicaInBytes": 5046273,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__15__20261223T1102Z",
+       "diskSizeInBytes": 5046273
+      }
+     }
+    },
+    "orders__2__23__20261223T1102Z": {
+     "reportedSizeInBytes": 5044937,
+     "estimatedSizeInBytes": 5044937,
+     "maxReportedSizePerReplicaInBytes": 5044937,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__23__20261223T1102Z",
+       "diskSizeInBytes": 5044937
+      }
+     }
+    },
+    "orders__2__20__20261223T1102Z": {
+     "reportedSizeInBytes": 5045217,
+     "estimatedSizeInBytes": 5045217,
+     "maxReportedSizePerReplicaInBytes": 5045217,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__20__20261223T1102Z",
+       "diskSizeInBytes": 5045217
+      }
+     }
+    },
+    "orders__0__8__20261223T1100Z": {
+     "reportedSizeInBytes": 5045166,
+     "estimatedSizeInBytes": 5045166,
+     "maxReportedSizePerReplicaInBytes": 5045166,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__8__20261223T1100Z",
+       "diskSizeInBytes": 5045166
+      }
+     }
+    },
+    "orders__2__5__20261223T1059Z": {
+     "reportedSizeInBytes": 5045854,
+     "estimatedSizeInBytes": 5045854,
+     "maxReportedSizePerReplicaInBytes": 5045854,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__5__20261223T1059Z",
+       "diskSizeInBytes": 5045854
+      }
+     }
+    },
+    "orders__2__10__20261223T1101Z": {
+     "reportedSizeInBytes": 5044185,
+     "estimatedSizeInBytes": 5044185,
+     "maxReportedSizePerReplicaInBytes": 5044185,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__10__20261223T1101Z",
+       "diskSizeInBytes": 5044185
+      }
+     }
+    },
+    "orders__2__13__20261223T1101Z": {
+     "reportedSizeInBytes": 5045865,
+     "estimatedSizeInBytes": 5045865,
+     "maxReportedSizePerReplicaInBytes": 5045865,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__13__20261223T1101Z",
+       "diskSizeInBytes": 5045865
+      }
+     }
+    },
+    "orders__0__18__20261223T1102Z": {
+     "reportedSizeInBytes": 5045041,
+     "estimatedSizeInBytes": 5045041,
+     "maxReportedSizePerReplicaInBytes": 5045041,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__18__20261223T1102Z",
+       "diskSizeInBytes": 5045041
+      }
+     }
+    },
+    "orders__3__3__20261223T1058Z": {
+     "reportedSizeInBytes": 5044974,
+     "estimatedSizeInBytes": 5044974,
+     "maxReportedSizePerReplicaInBytes": 5044974,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__3__20261223T1058Z",
+       "diskSizeInBytes": 5044974
+      }
+     }
+    },
+    "orders__1__7__20261223T1100Z": {
+     "reportedSizeInBytes": 5045742,
+     "estimatedSizeInBytes": 5045742,
+     "maxReportedSizePerReplicaInBytes": 5045742,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__7__20261223T1100Z",
+       "diskSizeInBytes": 5045742
+      }
+     }
+    },
+    "orders__0__22__20261223T1102Z": {
+     "reportedSizeInBytes": 5047250,
+     "estimatedSizeInBytes": 5047250,
+     "maxReportedSizePerReplicaInBytes": 5047250,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__22__20261223T1102Z",
+       "diskSizeInBytes": 5047250
+      }
+     }
+    },
+    "orders__3__7__20261223T1100Z": {
+     "reportedSizeInBytes": 5045102,
+     "estimatedSizeInBytes": 5045102,
+     "maxReportedSizePerReplicaInBytes": 5045102,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__7__20261223T1100Z",
+       "diskSizeInBytes": 5045102
+      }
+     }
+    },
+    "orders__2__2__20261223T1058Z": {
+     "reportedSizeInBytes": 5047182,
+     "estimatedSizeInBytes": 5047182,
+     "maxReportedSizePerReplicaInBytes": 5047182,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__2__20261223T1058Z",
+       "diskSizeInBytes": 5047182
+      }
+     }
+    },
+    "orders__3__19__20261223T1102Z": {
+     "reportedSizeInBytes": 5045225,
+     "estimatedSizeInBytes": 5045225,
+     "maxReportedSizePerReplicaInBytes": 5045225,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__19__20261223T1102Z",
+       "diskSizeInBytes": 5045225
+      }
+     }
+    },
+    "orders__3__16__20261223T1102Z": {
+     "reportedSizeInBytes": 5045913,
+     "estimatedSizeInBytes": 5045913,
+     "maxReportedSizePerReplicaInBytes": 5045913,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__16__20261223T1102Z",
+       "diskSizeInBytes": 5045913
+      }
+     }
+    },
+    "orders__0__2__20261223T1058Z": {
+     "reportedSizeInBytes": 5047350,
+     "estimatedSizeInBytes": 5047350,
+     "maxReportedSizePerReplicaInBytes": 5047350,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__2__20261223T1058Z",
+       "diskSizeInBytes": 5047350
+      }
+     }
+    },
+    "orders__0__12__20261223T1101Z": {
+     "reportedSizeInBytes": 5045585,
+     "estimatedSizeInBytes": 5045585,
+     "maxReportedSizePerReplicaInBytes": 5045585,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__12__20261223T1101Z",
+       "diskSizeInBytes": 5045585
+      }
+     }
+    },
+    "orders__0__15__20261223T1101Z": {
+     "reportedSizeInBytes": 5045969,
+     "estimatedSizeInBytes": 5045969,
+     "maxReportedSizePerReplicaInBytes": 5045969,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__15__20261223T1101Z",
+       "diskSizeInBytes": 5045969
+      }
+     }
+    },
+    "orders__2__22__20261223T1102Z": {
+     "reportedSizeInBytes": 5045153,
+     "estimatedSizeInBytes": 5045153,
+     "maxReportedSizePerReplicaInBytes": 5045153,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__22__20261223T1102Z",
+       "diskSizeInBytes": 5045153
+      }
+     }
+    },
+    "orders__0__25__20261223T1103Z": {
+     "reportedSizeInBytes": -1,
+     "estimatedSizeInBytes": -1,
+     "maxReportedSizePerReplicaInBytes": -1,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__25__20261223T1103Z",
+       "diskSizeInBytes": -1
+      }
+     }
+    },
+    "orders__2__19__20261223T1102Z": {
+     "reportedSizeInBytes": 5045497,
+     "estimatedSizeInBytes": 5045497,
+     "maxReportedSizePerReplicaInBytes": 5045497,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__19__20261223T1102Z",
+       "diskSizeInBytes": 5045497
+      }
+     }
+    },
+    "orders__3__13__20261223T1101Z": {
+     "reportedSizeInBytes": 5044785,
+     "estimatedSizeInBytes": 5044785,
+     "maxReportedSizePerReplicaInBytes": 5044785,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__13__20261223T1101Z",
+       "diskSizeInBytes": 5044785
+      }
+     }
+    },
+    "orders__1__22__20261223T1102Z": {
+     "reportedSizeInBytes": 5045257,
+     "estimatedSizeInBytes": 5045257,
+     "maxReportedSizePerReplicaInBytes": 5045257,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__22__20261223T1102Z",
+       "diskSizeInBytes": 5045257
+      }
+     }
+    },
+    "orders__2__16__20261223T1102Z": {
+     "reportedSizeInBytes": 5045201,
+     "estimatedSizeInBytes": 5045201,
+     "maxReportedSizePerReplicaInBytes": 5045201,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__16__20261223T1102Z",
+       "diskSizeInBytes": 5045201
+      }
+     }
+    },
+    "orders__3__10__20261223T1101Z": {
+     "reportedSizeInBytes": 5046418,
+     "estimatedSizeInBytes": 5046418,
+     "maxReportedSizePerReplicaInBytes": 5046418,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__10__20261223T1101Z",
+       "diskSizeInBytes": 5046418
+      }
+     }
+    },
+    "orders__1__24__20261223T1103Z": {
+     "reportedSizeInBytes": -1,
+     "estimatedSizeInBytes": -1,
+     "maxReportedSizePerReplicaInBytes": -1,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__24__20261223T1103Z",
+       "diskSizeInBytes": -1
+      }
+     }
+    },
+    "orders__3__11__20261223T1101Z": {
+     "reportedSizeInBytes": 5045601,
+     "estimatedSizeInBytes": 5045601,
+     "maxReportedSizePerReplicaInBytes": 5045601,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__11__20261223T1101Z",
+       "diskSizeInBytes": 5045601
+      }
+     }
+    },
+    "orders__2__4__20261223T1059Z": {
+     "reportedSizeInBytes": 5047671,
+     "estimatedSizeInBytes": 5047671,
+     "maxReportedSizePerReplicaInBytes": 5047671,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__4__20261223T1059Z",
+       "diskSizeInBytes": 5047671
+      }
+     }
+    },
+    "orders__3__22__20261223T1102Z": {
+     "reportedSizeInBytes": 5046393,
+     "estimatedSizeInBytes": 5046393,
+     "maxReportedSizePerReplicaInBytes": 5046393,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__22__20261223T1102Z",
+       "diskSizeInBytes": 5046393
+      }
+     }
+    },
+    "orders__1__1__20261223T1057Z": {
+     "reportedSizeInBytes": 5046100,
+     "estimatedSizeInBytes": 5046100,
+     "maxReportedSizePerReplicaInBytes": 5046100,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__1__20261223T1057Z",
+       "diskSizeInBytes": 5046100
+      }
+     }
+    },
+    "orders__0__13__20261223T1101Z": {
+     "reportedSizeInBytes": 5046633,
+     "estimatedSizeInBytes": 5046633,
+     "maxReportedSizePerReplicaInBytes": 5046633,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__13__20261223T1101Z",
+       "diskSizeInBytes": 5046633
+      }
+     }
+    },
+    "orders__3__9__20261223T1100Z": {
+     "reportedSizeInBytes": 5047232,
+     "estimatedSizeInBytes": 5047232,
+     "maxReportedSizePerReplicaInBytes": 5047232,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__9__20261223T1100Z",
+       "diskSizeInBytes": 5047232
+      }
+     }
+    },
+    "orders__3__14__20261223T1101Z": {
+     "reportedSizeInBytes": 5045545,
+     "estimatedSizeInBytes": 5045545,
+     "maxReportedSizePerReplicaInBytes": 5045545,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__14__20261223T1101Z",
+       "diskSizeInBytes": 5045545
+      }
+     }
+    },
+    "orders__0__24__20261223T1102Z": {
+     "reportedSizeInBytes": 5047666,
+     "estimatedSizeInBytes": 5047666,
+     "maxReportedSizePerReplicaInBytes": 5047666,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__24__20261223T1102Z",
+       "diskSizeInBytes": 5047666
+      }
+     }
+    },
+    "orders__1__19__20261223T1102Z": {
+     "reportedSizeInBytes": 5045417,
+     "estimatedSizeInBytes": 5045417,
+     "maxReportedSizePerReplicaInBytes": 5045417,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__19__20261223T1102Z",
+       "diskSizeInBytes": 5045417
+      }
+     }
+    },
+    "orders__1__16__20261223T1102Z": {
+     "reportedSizeInBytes": 5046706,
+     "estimatedSizeInBytes": 5046706,
+     "maxReportedSizePerReplicaInBytes": 5046706,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__16__20261223T1102Z",
+       "diskSizeInBytes": 5046706
+      }
+     }
+    },
+    "orders__0__21__20261223T1102Z": {
+     "reportedSizeInBytes": 5045857,
+     "estimatedSizeInBytes": 5045857,
+     "maxReportedSizePerReplicaInBytes": 5045857,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__21__20261223T1102Z",
+       "diskSizeInBytes": 5045857
+      }
+     }
+    },
+    "orders__0__0__20261223T1057Z": {
+     "reportedSizeInBytes": 5045610,
+     "estimatedSizeInBytes": 5045610,
+     "maxReportedSizePerReplicaInBytes": 5045610,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__0__20261223T1057Z",
+       "diskSizeInBytes": 5045610
+      }
+     }
+    },
+    "orders__0__7__20261223T1100Z": {
+     "reportedSizeInBytes": 5046574,
+     "estimatedSizeInBytes": 5046574,
+     "maxReportedSizePerReplicaInBytes": 5046574,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__7__20261223T1100Z",
+       "diskSizeInBytes": 5046574
+      }
+     }
+    },
+    "orders__3__2__20261223T1058Z": {
+     "reportedSizeInBytes": 5044989,
+     "estimatedSizeInBytes": 5044989,
+     "maxReportedSizePerReplicaInBytes": 5044989,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__2__20261223T1058Z",
+       "diskSizeInBytes": 5044989
+      }
+     }
+    },
+    "orders__0__5__20261223T1059Z": {
+     "reportedSizeInBytes": 5045806,
+     "estimatedSizeInBytes": 5045806,
+     "maxReportedSizePerReplicaInBytes": 5045806,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__5__20261223T1059Z",
+       "diskSizeInBytes": 5045806
+      }
+     }
+    },
+    "orders__0__19__20261223T1102Z": {
+     "reportedSizeInBytes": 5044713,
+     "estimatedSizeInBytes": 5044713,
+     "maxReportedSizePerReplicaInBytes": 5044713,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__19__20261223T1102Z",
+       "diskSizeInBytes": 5044713
+      }
+     }
+    },
+    "orders__1__21__20261223T1102Z": {
+     "reportedSizeInBytes": 5046793,
+     "estimatedSizeInBytes": 5046793,
+     "maxReportedSizePerReplicaInBytes": 5046793,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__21__20261223T1102Z",
+       "diskSizeInBytes": 5046793
+      }
+     }
+    },
+    "orders__0__16__20261223T1102Z": {
+     "reportedSizeInBytes": 5046241,
+     "estimatedSizeInBytes": 5046241,
+     "maxReportedSizePerReplicaInBytes": 5046241,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__16__20261223T1102Z",
+       "diskSizeInBytes": 5046241
+      }
+     }
+    },
+    "orders__1__8__20261223T1100Z": {
+     "reportedSizeInBytes": 5044886,
+     "estimatedSizeInBytes": 5044886,
+     "maxReportedSizePerReplicaInBytes": 5044886,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__8__20261223T1100Z",
+       "diskSizeInBytes": 5044886
+      }
+     }
+    },
+    "orders__2__8__20261223T1100Z": {
+     "reportedSizeInBytes": 5047023,
+     "estimatedSizeInBytes": 5047023,
+     "maxReportedSizePerReplicaInBytes": 5047023,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__8__20261223T1100Z",
+       "diskSizeInBytes": 5047023
+      }
+     }
+    },
+    "orders__3__25__20261223T1103Z": {
+     "reportedSizeInBytes": -1,
+     "estimatedSizeInBytes": -1,
+     "maxReportedSizePerReplicaInBytes": -1,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__25__20261223T1103Z",
+       "diskSizeInBytes": -1
+      }
+     }
+    },
+    "orders__3__17__20261223T1102Z": {
+     "reportedSizeInBytes": 5046153,
+     "estimatedSizeInBytes": 5046153,
+     "maxReportedSizePerReplicaInBytes": 5046153,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__17__20261223T1102Z",
+       "diskSizeInBytes": 5046153
+      }
+     }
+    },
+    "orders__0__3__20261223T1058Z": {
+     "reportedSizeInBytes": 5044614,
+     "estimatedSizeInBytes": 5044614,
+     "maxReportedSizePerReplicaInBytes": 5044614,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__3__20261223T1058Z",
+       "diskSizeInBytes": 5044614
+      }
+     }
+    },
+    "orders__1__10__20261223T1101Z": {
+     "reportedSizeInBytes": 5046537,
+     "estimatedSizeInBytes": 5046537,
+     "maxReportedSizePerReplicaInBytes": 5046537,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__10__20261223T1101Z",
+       "diskSizeInBytes": 5046537
+      }
+     }
+    },
+    "orders__3__0__20261223T1057Z": {
+     "reportedSizeInBytes": 5044930,
+     "estimatedSizeInBytes": 5044930,
+     "maxReportedSizePerReplicaInBytes": 5044930,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__0__20261223T1057Z",
+       "diskSizeInBytes": 5044930
+      }
+     }
+    },
+    "orders__1__13__20261223T1101Z": {
+     "reportedSizeInBytes": 5045865,
+     "estimatedSizeInBytes": 5045865,
+     "maxReportedSizePerReplicaInBytes": 5045865,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__13__20261223T1101Z",
+       "diskSizeInBytes": 5045865
+      }
+     }
+    },
+    "orders__1__3__20261223T1058Z": {
+     "reportedSizeInBytes": 5045030,
+     "estimatedSizeInBytes": 5045030,
+     "maxReportedSizePerReplicaInBytes": 5045030,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__3__20261223T1058Z",
+       "diskSizeInBytes": 5045030
+      }
+     }
+    },
+    "orders__0__10__20261223T1101Z": {
+     "reportedSizeInBytes": 5045393,
+     "estimatedSizeInBytes": 5045393,
+     "maxReportedSizePerReplicaInBytes": 5045393,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__10__20261223T1101Z",
+       "diskSizeInBytes": 5045393
+      }
+     }
+    },
+    "orders__3__5__20261223T1059Z": {
+     "reportedSizeInBytes": 5046198,
+     "estimatedSizeInBytes": 5046198,
+     "maxReportedSizePerReplicaInBytes": 5046198,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__5__20261223T1059Z",
+       "diskSizeInBytes": 5046198
+      }
+     }
+    },
+    "orders__2__1__20261223T1057Z": {
+     "reportedSizeInBytes": 5045860,
+     "estimatedSizeInBytes": 5045860,
+     "maxReportedSizePerReplicaInBytes": 5045860,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__1__20261223T1057Z",
+       "diskSizeInBytes": 5045860
+      }
+     }
+    },
+    "orders__0__9__20261223T1100Z": {
+     "reportedSizeInBytes": 5046880,
+     "estimatedSizeInBytes": 5046880,
+     "maxReportedSizePerReplicaInBytes": 5046880,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__9__20261223T1100Z",
+       "diskSizeInBytes": 5046880
+      }
+     }
+    },
+    "orders__3__4__20261223T1059Z": {
+     "reportedSizeInBytes": 5046775,
+     "estimatedSizeInBytes": 5046775,
+     "maxReportedSizePerReplicaInBytes": 5046775,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__4__20261223T1059Z",
+       "diskSizeInBytes": 5046775
+      }
+     }
+    },
+    "orders__2__17__20261223T1102Z": {
+     "reportedSizeInBytes": 5047170,
+     "estimatedSizeInBytes": 5047170,
+     "maxReportedSizePerReplicaInBytes": 5047170,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__17__20261223T1102Z",
+       "diskSizeInBytes": 5047170
+      }
+     }
+    },
+    "orders__1__4__20261223T1059Z": {
+     "reportedSizeInBytes": 5046887,
+     "estimatedSizeInBytes": 5046887,
+     "maxReportedSizePerReplicaInBytes": 5046887,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__4__20261223T1059Z",
+       "diskSizeInBytes": 5046887
+      }
+     }
+    },
+    "orders__0__1__20261223T1057Z": {
+     "reportedSizeInBytes": 5046356,
+     "estimatedSizeInBytes": 5046356,
+     "maxReportedSizePerReplicaInBytes": 5046356,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__1__20261223T1057Z",
+       "diskSizeInBytes": 5046356
+      }
+     }
+    },
+    "orders__2__6__20261223T1100Z": {
+     "reportedSizeInBytes": 5045694,
+     "estimatedSizeInBytes": 5045694,
+     "maxReportedSizePerReplicaInBytes": 5045694,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__6__20261223T1100Z",
+       "diskSizeInBytes": 5045694
+      }
+     }
+    },
+    "orders__0__6__20261223T1100Z": {
+     "reportedSizeInBytes": 5046206,
+     "estimatedSizeInBytes": 5046206,
+     "maxReportedSizePerReplicaInBytes": 5046206,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__6__20261223T1100Z",
+       "diskSizeInBytes": 5046206
+      }
+     }
+    },
+    "orders__3__24__20261223T1103Z": {
+     "reportedSizeInBytes": 5046201,
+     "estimatedSizeInBytes": 5046201,
+     "maxReportedSizePerReplicaInBytes": 5046201,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__24__20261223T1103Z",
+       "diskSizeInBytes": 5046201
+      }
+     }
+    },
+    "orders__3__12__20261223T1101Z": {
+     "reportedSizeInBytes": 5046329,
+     "estimatedSizeInBytes": 5046329,
+     "maxReportedSizePerReplicaInBytes": 5046329,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__12__20261223T1101Z",
+       "diskSizeInBytes": 5046329
+      }
+     }
+    },
+    "orders__2__21__20261223T1102Z": {
+     "reportedSizeInBytes": 5045169,
+     "estimatedSizeInBytes": 5045169,
+     "maxReportedSizePerReplicaInBytes": 5045169,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__21__20261223T1102Z",
+       "diskSizeInBytes": 5045169
+      }
+     }
+    },
+    "orders__0__14__20261223T1101Z": {
+     "reportedSizeInBytes": 5045721,
+     "estimatedSizeInBytes": 5045721,
+     "maxReportedSizePerReplicaInBytes": 5045721,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__14__20261223T1101Z",
+       "diskSizeInBytes": 5045721
+      }
+     }
+    },
+    "orders__0__11__20261223T1101Z": {
+     "reportedSizeInBytes": 5046545,
+     "estimatedSizeInBytes": 5046545,
+     "maxReportedSizePerReplicaInBytes": 5046545,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__11__20261223T1101Z",
+       "diskSizeInBytes": 5046545
+      }
+     }
+    },
+    "orders__2__14__20261223T1101Z": {
+     "reportedSizeInBytes": 5045705,
+     "estimatedSizeInBytes": 5045705,
+     "maxReportedSizePerReplicaInBytes": 5045705,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__14__20261223T1101Z",
+       "diskSizeInBytes": 5045705
+      }
+     }
+    },
+    "orders__0__20__20261223T1102Z": {
+     "reportedSizeInBytes": 5045969,
+     "estimatedSizeInBytes": 5045969,
+     "maxReportedSizePerReplicaInBytes": 5045969,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__20__20261223T1102Z",
+       "diskSizeInBytes": 5045969
+      }
+     }
+    },
+    "orders__1__17__20261223T1102Z": {
+     "reportedSizeInBytes": 5046481,
+     "estimatedSizeInBytes": 5046481,
+     "maxReportedSizePerReplicaInBytes": 5046481,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__17__20261223T1102Z",
+       "diskSizeInBytes": 5046481
+      }
+     }
+    },
+    "orders__0__23__20261223T1102Z": {
+     "reportedSizeInBytes": 5044961,
+     "estimatedSizeInBytes": 5044961,
+     "maxReportedSizePerReplicaInBytes": 5044961,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__23__20261223T1102Z",
+       "diskSizeInBytes": 5044961
+      }
+     }
+    },
+    "orders__2__9__20261223T1101Z": {
+     "reportedSizeInBytes": 5046615,
+     "estimatedSizeInBytes": 5046615,
+     "maxReportedSizePerReplicaInBytes": 5046615,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__9__20261223T1101Z",
+       "diskSizeInBytes": 5046615
+      }
+     }
+    },
+    "orders__2__11__20261223T1101Z": {
+     "reportedSizeInBytes": 5045745,
+     "estimatedSizeInBytes": 5045745,
+     "maxReportedSizePerReplicaInBytes": 5045745,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__11__20261223T1101Z",
+       "diskSizeInBytes": 5045745
+      }
+     }
+    },
+    "orders__1__11__20261223T1101Z": {
+     "reportedSizeInBytes": 5046618,
+     "estimatedSizeInBytes": 5046618,
+     "maxReportedSizePerReplicaInBytes": 5046618,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__11__20261223T1101Z",
+       "diskSizeInBytes": 5046618
+      }
+     }
+    },
+    "orders__3__6__20261223T1100Z": {
+     "reportedSizeInBytes": 5045662,
+     "estimatedSizeInBytes": 5045662,
+     "maxReportedSizePerReplicaInBytes": 5045662,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__6__20261223T1100Z",
+       "diskSizeInBytes": 5045662
+      }
+     }
+    },
+    "orders__1__14__20261223T1101Z": {
+     "reportedSizeInBytes": 5046321,
+     "estimatedSizeInBytes": 5046321,
+     "maxReportedSizePerReplicaInBytes": 5046321,
+     "serverInfo": {
+      "Server_172.21.0.5_7051": {
+       "segmentName": "orders__1__14__20261223T1101Z",
+       "diskSizeInBytes": 5046321
+      }
+     }
+    },
+    "orders__2__24__20261223T1103Z": {
+     "reportedSizeInBytes": -1,
+     "estimatedSizeInBytes": -1,
+     "maxReportedSizePerReplicaInBytes": -1,
+     "serverInfo": {
+      "Server_172.21.0.5_7052": {
+       "segmentName": "orders__2__24__20261223T1103Z",
+       "diskSizeInBytes": -1
+      }
+     }
+    },
+    "orders__3__21__20261223T1102Z": {
+     "reportedSizeInBytes": 5045313,
+     "estimatedSizeInBytes": 5045313,
+     "maxReportedSizePerReplicaInBytes": 5045313,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__3__21__20261223T1102Z",
+       "diskSizeInBytes": 5045313
+      }
+     }
+    },
+    "orders__0__17__20261223T1102Z": {
+     "reportedSizeInBytes": 5045009,
+     "estimatedSizeInBytes": 5045009,
+     "maxReportedSizePerReplicaInBytes": 5045009,
+     "serverInfo": {
+      "Server_172.21.0.5_7050": {
+       "segmentName": "orders__0__17__20261223T1102Z",
+       "diskSizeInBytes": 5045009
+      }
+     }
+    }
+   }
+  }
+ }
+}
